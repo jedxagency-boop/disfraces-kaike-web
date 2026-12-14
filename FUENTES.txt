@@ -1,0 +1,37 @@
+ninos-01.jpg <- https://i.pinimg.com/474x/b8/85/6b/b8856ba1508d1edea06601936698876e.jpg
+ninos-02.jpg <- https://i.pinimg.com/474x/f7/6c/35/f76c35aacd6f6b38cd8656754f6330e4.jpg
+ninos-03.jpg <- https://i.pinimg.com/474x/d7/83/4b/d7834b24fdcaa537c7d5df7b619bf110.jpg
+ninos-04.jpg <- https://i.pinimg.com/474x/8e/00/c2/8e00c2ccecd3a1b6dc351aaa8b5c74df.jpg
+ninos-05.jpg <- https://i.pinimg.com/474x/37/18/c2/3718c2d9e502c718dec732c32fcffd8f.jpg
+ninos-06.jpg <- https://i.pinimg.com/474x/b8/3d/89/b83d89f7bc36dd10963a008a963167b8.jpg
+ninos-07.jpg <- https://i.pinimg.com/474x/d9/08/f1/d908f188813ff71734ca541a7d04bbf8.jpg
+ninos-08.jpg <- https://i.pinimg.com/474x/65/49/df/6549df405a70651ef2e7dc511f21d1fe.jpg
+ninos-09.jpg <- https://i.pinimg.com/474x/a5/ad/35/a5ad355644e850d5c738b3adcd9b045b.jpg
+ninos-10.jpg <- https://i.pinimg.com/474x/f2/38/b4/f238b4f42aa8b2a6f41605922930facd.jpg
+ninos-11.jpg <- https://i.pinimg.com/474x/7a/89/8a/7a898a4877655e4055d4de555cda1f87.jpg
+ninos-12.jpg <- https://i.pinimg.com/474x/ba/ee/ae/baeeae32e8fc56caa0d9c7c3569b63bb.jpg
+halloween-01.jpg <- https://i.pinimg.com/474x/a1/3a/b8/a13ab872f41de2aea42ad2555e10e8df.jpg
+halloween-02.jpg <- https://i.pinimg.com/474x/9f/97/8e/9f978e888cd238b3ab7afb96d8f95dc1.jpg
+halloween-03.jpg <- https://i.pinimg.com/474x/c4/80/b2/c480b29f1a313591bb79d9eafe7218b9.jpg
+halloween-04.jpg <- https://i.pinimg.com/474x/6e/1d/1e/6e1d1e1618aff7e99e9a90a83b411d17.jpg
+halloween-05.jpg <- https://i.pinimg.com/474x/49/0a/c1/490ac172626bb6da2e37ff31ba5dc505.jpg
+halloween-06.jpg <- https://i.pinimg.com/474x/7a/11/e7/7a11e781fa44c287e8a19f5e1883d100.jpg
+halloween-07.jpg <- https://i.pinimg.com/474x/dd/9a/a6/dd9aa6f367d1e2ab23d95a1b343f7f32.jpg
+halloween-08.jpg <- https://i.pinimg.com/474x/34/9c/e0/349ce05333f4a1dca6776762724436a3.jpg
+halloween-09.jpg <- https://i.pinimg.com/474x/84/dc/99/84dc99f71679b57fc5fef472b88a448a.jpg
+halloween-10.jpg <- https://i.pinimg.com/474x/80/d0/a7/80d0a738759c2833b24d63a39abd0fe2.jpg
+halloween-11.jpg <- https://i.pinimg.com/474x/2c/af/1e/2caf1e88eedd97bf46c5cac5cb1428d1.jpg
+navidad-01.jpg <- https://i.pinimg.com/474x/e4/5d/e8/e45de8189e0bcd0757a9af4e9e0f63b7.jpg
+navidad-02.jpg <- https://i.pinimg.com/474x/2c/39/eb/2c39ebe208bd326fa1cb855b975018f1.jpg
+navidad-03.jpg <- https://i.pinimg.com/474x/64/08/ae/6408ae2a1268d29cb53b7c83fec23b80.jpg
+navidad-04.jpg <- https://i.pinimg.com/474x/81/d8/03/81d803fb4feb0c8cdfd4a9a72be6d045.jpg
+navidad-05.jpg <- https://i.pinimg.com/474x/77/09/0f/77090fbbe0ab28a652da0240bf655b57.jpg
+navidad-06.jpg <- https://i.pinimg.com/474x/3e/f9/95/3ef995f16804e0b1a138166088921198.jpg
+navidad-07.jpg <- https://i.pinimg.com/474x/a5/2d/86/a52d8690a83225e07d168e135b6ec46e.jpg
+navidad-08.jpg <- https://i.pinimg.com/474x/46/65/4b/46654bd555792b8c64609e5d4eed3ff5.jpg
+navidad-09.jpg <- https://i.pinimg.com/474x/9f/15/aa/9f15aac91523664156e16236aa398b35.jpg
+navidad-10.jpg <- https://i.pinimg.com/474x/a3/73/4f/a3734f435bc8d6ec5e5cfee3ec73aa32.jpg
+navidad-11.jpg <- https://i.pinimg.com/474x/d7/b7/f2/d7b7f29e39de1083d51d7af826b1a703.jpg
+navidad-12.jpg <- https://i.pinimg.com/474x/81/b7/eb/81b7eb3b4a7a88227aff9a87d56a86b0.jpg
+
+assets/fondos/circo.webp — imagen de fondo del circo que pasó Edwin (provisional)

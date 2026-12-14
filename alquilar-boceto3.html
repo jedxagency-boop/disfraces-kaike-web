@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disfraces Kaike · Boceto 3 de «Cómo alquilar»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--tinta:#2B1A5A;--fucsia:#FF4FA3;--amarillo:#FFC300;--celeste:#E6F5FB;--ease:cubic-bezier(.65,0,.35,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Nunito",sans-serif;color:var(--tinta);background:var(--celeste);overflow-x:hidden}
+img{display:block}
+.cartel{background:var(--tinta);color:#fff;text-align:center;padding:24px 20px}
+.cartel b{font-family:"Lilita One";font-weight:400;font-size:30px;color:var(--amarillo)}
+.cartel p{opacity:.85;margin-top:4px}
+
+.alquilar{position:relative;background:var(--celeste);overflow:hidden;padding-top:100px}
+.sec-head{position:relative;z-index:3;text-align:center}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.sec-head h2{font-family:"Lilita One";font-weight:400;font-size:clamp(40px,6vw,72px);margin-top:10px;line-height:1}
+.sec-head h2 b{color:var(--fucsia);font-weight:400}
+
+/* Fondo del circo: celeste, suave y poco nítido (como la imagen de las montañas) */
+.fondo{position:absolute;inset:0;z-index:0;pointer-events:none;isolation:isolate}
+
+.fondo img{width:100%;height:100%;object-fit:cover;object-position:center top;
+  filter:grayscale(1) sepia(1) hue-rotate(160deg) saturate(1.6) blur(2.4px) contrast(.6) brightness(1.15);opacity:.6;mix-blend-mode:multiply}
+.fondo::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(ellipse 60% 40% at 30% 30%,rgba(230,245,251,.55),transparent 70%),
+  radial-gradient(ellipse 50% 35% at 70% 65%,rgba(230,245,251,.45),transparent 70%),
+  linear-gradient(180deg,var(--celeste) 0%,rgba(230,245,251,0) 12%,rgba(230,245,251,0) 88%,var(--celeste) 100%)}
+
+/* Lienzo con las mismas proporciones de tu dibujo (768 × 1280) */
+.lienzo{position:relative;z-index:2;height:max(1500px,135vw);max-height:2100px}
+.lienzo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.linea{fill:none;stroke:#6f6a86;stroke-width:1.3;vector-effect:non-scaling-stroke}
+.punto{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#9b1238;border:2px solid #2b1a2a;z-index:4}
+.bola{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--fucsia);border:4px solid #fff;box-shadow:0 0 0 10px rgba(255,79,163,.22);z-index:5}
+
+/* Fotos con la forma de tu imagen 2 */
+.foto{position:absolute;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto.a img{object-position:center 30%}
+.foto.c img{object-position:center 0;transform:translateY(7%)}
+.foto.a{left:0;top:11%;width:63%;height:27%;-webkit-mask-image:var(--ma);mask-image:var(--ma)}
+.foto.b{left:42%;top:37%;width:58%;height:30%;-webkit-mask-image:var(--mb);mask-image:var(--mb)}
+.foto.c{left:0;top:65%;width:57%;height:30%;-webkit-mask-image:var(--mc);mask-image:var(--mc)}
+
+/* Texto pequeño junto a cada punto */
+.txt{position:absolute;z-index:4;max-width:330px}
+.txt h3{font-family:"Nunito";font-weight:800;font-size:clamp(14px,1.4vw,20px);letter-spacing:.08em;text-transform:uppercase}
+.txt h3 span{color:var(--fucsia);margin-right:6px}
+.txt ul{list-style:none;margin-top:10px;display:grid;gap:5px;font-size:clamp(12px,1.05vw,15px);color:#4d5a72}
+.txt li b{color:var(--tinta)}
+.txt.t1{left:65%;top:16.5%}
+.txt.t2{left:12%;top:47.5%;max-width:28%}
+.txt.t3{right:13%;top:74.5%;text-align:right;max-width:32%}
+@media (max-width:700px){.txt{max-width:40%!important}.txt.t1{left:60%}}
+</style>
+</head>
+<body>
+<div class="cartel"><b>Boceto 3 · Tu línea + tus formas + circo de fondo</b><p>La línea sigue tu dibujo, las fotos tienen la forma de tu imagen 2 y el fondo es el circo en celeste, poco nítido. Baja despacio para ver el círculo moverse.</p></div>
+
+<section class="alquilar">
+  <div class="fondo"><img src="assets/fondos/circo.webp" alt=""></div>
+  <div class="sec-head"><span class="eyebrow">Cómo alquilar</span><h2>Así de <b>fácil</b></h2></div>
+
+  <div class="lienzo" id="lienzo">
+    <svg viewBox="0 0 768 1280" preserveAspectRatio="none" aria-hidden="true">
+      <path class="linea" id="trazo" d="M483 195 C600 197 680 212 728 288 C755 330 752 362 650 402 C510 455 250 478 160 528 C110 553 90 575 85 588 C55 625 62 700 200 762 C350 830 580 860 678 931 C722 952 738 990 726 1020 C700 1080 560 1118 480 1145 C428 1162 468 1186 475 1196 C479 1205 471 1210 467 1217"/>
+    </svg>
+
+    <div class="foto a"><img src="assets/pinterest/ninos-07.jpg" alt="Niño disfrazado de explorador con globos"></div>
+    <div class="foto b"><img src="assets/pinterest/ninos-05.jpg" alt="Niño disfrazado de bombero"></div>
+    <div class="foto c"><img src="assets/pinterest/ninos-04.jpg" alt="Niños disfrazados de vaquera y vaquero"></div>
+
+    <span class="punto" data-x="483" data-y="195"></span>
+    <span class="punto" data-x="85" data-y="588"></span>
+    <span class="punto" data-x="678" data-y="931"></span>
+    <span class="punto" data-x="467" data-y="1217"></span>
+    <span class="bola" id="bola"></span>
+
+    <div class="txt t1"><h3><span>01</span>Elige tu disfraz</h3><ul><li><b>Tallas:</b> desde la 4 hasta adulto</li><li><b>Precio:</b> desde S/ 15</li><li><b>Dónde:</b> en la tienda o por WhatsApp</li></ul></div>
+    <div class="txt t2"><h3><span>02</span>Deja tu DNI</h3><ul><li><b>Garantía:</b> tu DNI físico</li><li><b>Se queda:</b> mientras usas el disfraz</li><li><b>Lo recoges:</b> cuando lo devuelves</li></ul></div>
+    <div class="txt t3"><h3><span>03</span>Disfruta y devuélvelo</h3><ul><li><b>Días:</b> los que necesites, hasta 1 semana</li><li><b>Si te pasas:</b> solo te avisamos</li><li><b>Horario:</b> de 7 a. m. a 3 p. m.</li></ul></div>
+  </div>
+</section>
+<div style="height:60vh;background:var(--celeste)"></div>
+
+<script>
+/* Formas de tu imagen 2 (cada una en su propia caja de 100 × 100), con borde difuminado */
+const forma = d => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='-8 -8 116 116' preserveAspectRatio='none'><filter id='f' x='-30%' y='-30%' width='160%' height='160%'><feGaussianBlur stdDeviation='3.4'/></filter><path filter='url(#f)' d='${d}'/></svg>`)}")`;
+const L = document.getElementById("lienzo");
+// A: arriba a la izquierda — borde superior ondulado, panza redonda a la derecha, base inclinada
+L.style.setProperty("--ma", forma("M-12 14 C2 6 18 4 30 6 C36 7 40 15 46 13 C56 6 66 3 76 10 C86 16 92 32 97 46 C101 62 92 74 78 82 C64 90 52 97 44 95 C30 92 14 91 -12 94 Z"));
+// B: al medio a la derecha — techo plano, lado izquierdo redondo, cola que baja a la derecha
+L.style.setProperty("--mb", forma("M10 4 C30 1 60 0 82 2 C92 3 100 6 112 8 L112 99 C96 100 84 97 74 90 C64 80 50 72 30 71 C14 70 2 66 1 50 C0 30 2 10 10 4 Z"));
+// C: abajo a la izquierda — hombro hundido arriba, lado derecho redondo, punta que baja
+L.style.setProperty("--mc", forma("M-12 2 C10 4 30 16 47 23 C60 20 76 20 90 30 C100 42 100 62 94 74 C86 88 70 98 52 100 C38 98 24 92 12 84 C4 76 -2 66 -12 50 Z"));
+
+const trazo = document.getElementById("trazo"), bola = document.getElementById("bola");
+const largo = trazo.getTotalLength();
+const enPantalla = p => ({ x: p.x / 768 * L.clientWidth, y: p.y / 1280 * L.clientHeight });
+function ubicar(){
+  L.querySelectorAll(".punto").forEach(s => { const q = enPantalla({x:+s.dataset.x, y:+s.dataset.y}); s.style.left = q.x+"px"; s.style.top = q.y+"px"; });
+  mover();
+}
+function mover(){
+  const R = L.getBoundingClientRect();
+  const t = Math.max(0, Math.min(1, (innerHeight*0.55 - R.top - R.height*0.15) / (R.height*0.8)));
+  const q = enPantalla(trazo.getPointAtLength(t * largo));
+  bola.style.left = q.x+"px"; bola.style.top = q.y+"px";
+}
+addEventListener("scroll", mover, {passive:true});
+addEventListener("resize", ubicar);
+ubicar();
+</script>
+</body>
+</html>

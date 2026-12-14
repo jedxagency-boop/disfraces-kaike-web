@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disfraces Kaike · 10 bocetos de branding (niños)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bangers&family=Bungee&family=Chewy&family=Comic+Neue:wght@400;700&family=Fredoka:wght@400;600;700&family=Gochi+Hand&family=Grandstander:wght@400;700;800&family=Karla:wght@400;700&family=Lilita+One&family=Nunito:wght@400;700;800&family=Patrick+Hand&family=Righteous&family=Rubik+Mono+One&family=Rubik:wght@400;700&family=Shrikhand&family=Work+Sans:wght@400;600&family=Baloo+2:wght@500;700;800&family=Fredericka+the+Great&family=Titan+One&family=Sniglet:wght@400;800&family=Lobster&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Nunito",system-ui,sans-serif;background:#f4f1ea;color:#222;padding:48px 20px 80px}
+  header{max-width:1200px;margin:0 auto 40px}
+  header h1{font-family:"Lilita One";font-size:clamp(28px,4vw,44px);font-weight:400}
+  header p{margin-top:8px;max-width:60ch;color:#555}
+  .grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  @media (max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}}
+
+  .card{--bg:#fff;--ink:#222;--a1:#f00;--a2:#0f0;--a3:#00f;--fh:"Lilita One";--fb:"Nunito";
+    position:relative;overflow:hidden;background:var(--bg);color:var(--ink);font-family:var(--fb);
+    border-radius:20px;padding:28px 28px 24px;min-height:360px;display:flex;flex-direction:column;gap:16px}
+  .num{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75;position:relative;z-index:1}
+  .wm{font-family:var(--fh);font-size:clamp(34px,4.4vw,52px);line-height:.95;position:relative;z-index:1}
+  .wm small{display:block;font-size:.42em;letter-spacing:.12em;text-transform:uppercase}
+  .hl{font-family:var(--fh);font-weight:400;font-size:22px;position:relative;z-index:1}
+  .row{display:flex;align-items:center;gap:14px;position:relative;z-index:1;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 22px;font-family:var(--fb);font-weight:700;font-size:15px;text-decoration:none;cursor:pointer}
+  .wa{width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.2);flex:none}
+  .wa svg{width:30px;height:30px}
+  .pal{list-style:none;display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;position:relative;z-index:1}
+  .pal li{font-size:12px;font-family:ui-monospace,Consolas,monospace;display:flex;flex-direction:column;align-items:center;gap:4px}
+  .pal i{display:block;width:42px;height:42px;border-radius:10px;background:var(--c);border:2px solid rgba(0,0,0,.12)}
+  .fonts{font-size:13px;opacity:.8;position:relative;z-index:1}
+
+  /* 01 Piñata */
+  .c1{--bg:#FFF4D6;--ink:#2B1A5A;--a1:#FF4FA3;--a2:#00B8D9;--a3:#FFC300;--fh:"Lilita One";--fb:"Nunito";
+    background-image:radial-gradient(circle at 12% 18%,#FF4FA3 0 5px,transparent 6px),radial-gradient(circle at 88% 12%,#00B8D9 0 6px,transparent 7px),radial-gradient(circle at 78% 60%,#FFC300 0 5px,transparent 6px),radial-gradient(circle at 92% 85%,#FF4FA3 0 4px,transparent 5px),radial-gradient(circle at 60% 22%,#FFC300 0 4px,transparent 5px)}
+  .c1 .wm b{color:var(--a1)}
+  .c1 .btn{background:var(--a1);color:#fff;border-radius:999px;box-shadow:4px 4px 0 var(--ink)}
+
+  /* 02 Feria */
+  .c2{--bg:#FFF8EC;--ink:#3A1010;--a1:#E63946;--a2:#F4A261;--a3:#2A9D8F;--fh:"Shrikhand";--fb:"Rubik";padding-top:52px}
+  .c2::before{content:"";position:absolute;inset:0 0 auto 0;height:28px;background:repeating-linear-gradient(90deg,#E63946 0 28px,#FFF8EC 28px 56px);border-bottom:3px solid #3A1010}
+  .c2 .wm b{color:var(--a1)}
+  .c2 .btn{background:var(--a3);color:#fff;border-radius:8px;border:3px solid var(--ink)}
+
+  /* 03 Crayola */
+  .c3{--bg:#FFFFFF;--ink:#1D3557;--a1:#FF6B35;--a2:#4CC9F0;--a3:#80ED99;--fh:"Gochi Hand";--fb:"Patrick Hand";
+    background-image:repeating-linear-gradient(0deg,transparent 0 31px,#cfe3f5 31px 32px);border-radius:255px 15px 225px 15px/15px 225px 15px 255px;border:3px solid var(--ink)}
+  .c3 .wm{font-size:clamp(40px,5vw,60px)}
+  .c3 .wm b{color:var(--a1);text-decoration:underline wavy var(--a2) 3px}
+  .c3 .btn{background:var(--a3);color:var(--ink);border:3px solid var(--ink);border-radius:255px 15px 225px 15px/15px 225px 15px 255px;font-size:18px}
+
+  /* 04 Cómic */
+  .c4{--bg:#FFE600;--ink:#111;--a1:#E4002B;--a2:#0057FF;--a3:#FFFFFF;--fh:"Bangers";--fb:"Comic Neue";
+    background-image:radial-gradient(rgba(0,0,0,.14) 1.5px,transparent 2px);background-size:10px 10px;border:4px solid #111;border-radius:6px}
+  .c4 .wm{letter-spacing:.03em;color:#fff;-webkit-text-stroke:2px #111;text-shadow:4px 4px 0 var(--a1)}
+  .c4 .wm small{color:var(--ink);-webkit-text-stroke:0;text-shadow:none}
+  .c4 .hl{font-size:26px;background:#fff;border:3px solid #111;padding:6px 12px;align-self:flex-start;border-radius:16px}
+  .c4 .btn{background:var(--a2);color:#fff;border:3px solid #111;box-shadow:5px 5px 0 #111;text-transform:uppercase}
+
+  /* 05 Pastel caramelo */
+  .c5{--bg:#FFF0F5;--ink:#5B3A6B;--a1:#FF8FB1;--a2:#B5EAD7;--a3:#C7CEEA;--fh:"Fredoka";--fb:"Fredoka";border-radius:32px}
+  .c5::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:#B5EAD7;right:-60px;top:-70px;opacity:.7}
+  .c5 .wm{font-weight:700}
+  .c5 .wm b{color:var(--a1)}
+  .c5 .hl{font-weight:600}
+  .c5 .btn{background:var(--a1);color:#fff;border-radius:999px;font-weight:600}
+
+  /* 06 Juguetería 70s */
+  .c6{--bg:#F6E7C8;--ink:#4A2C17;--a1:#E76F24;--a2:#F2B134;--a3:#3E8E7E;--fh:"Righteous";--fb:"Karla"}
+  .c6::after{content:"";position:absolute;right:-90px;bottom:-90px;width:260px;height:260px;border-radius:50%;
+    background:radial-gradient(circle,#F6E7C8 0 40px,#3E8E7E 41px 62px,#F2B134 63px 84px,#E76F24 85px 106px,#4A2C17 107px 128px,transparent 129px)}
+  .c6 .wm b{color:var(--a1)}
+  .c6 .btn{background:var(--ink);color:var(--a2);border-radius:14px}
+
+  /* 07 Chicha de barrio */
+  .c7{--bg:#FF2E93;--ink:#111;--a1:#FFF200;--a2:#00FF85;--a3:#00D1FF;--fh:"Bungee";--fb:"Archivo Black";border-radius:4px}
+  .c7 .wm{color:var(--a1);-webkit-text-stroke:2px #111;text-shadow:3px 3px 0 var(--a2),6px 6px 0 #111}
+  .c7 .wm small{color:#111;-webkit-text-stroke:0;text-shadow:none;background:var(--a2);display:inline-block;padding:2px 8px}
+  .c7 .hl{color:#fff;font-size:20px}
+  .c7 .btn{background:var(--a1);color:#111;border:3px solid #111;text-transform:uppercase;font-family:"Archivo Black";font-weight:400}
+
+  /* 08 Cuento */
+  .c8{--bg:#EDE7FF;--ink:#2D1B69;--a1:#8B5CF6;--a2:#F9C846;--a3:#FF8FAB;--fh:"Grandstander";--fb:"Nunito";
+    background-image:radial-gradient(circle at 85% 20%,#F9C846 0 3px,transparent 4px),radial-gradient(circle at 70% 40%,#F9C846 0 2px,transparent 3px),radial-gradient(circle at 92% 50%,#FF8FAB 0 3px,transparent 4px)}
+  .c8 .wm{font-weight:800}
+  .c8 .wm b{background:linear-gradient(90deg,#8B5CF6,#FF8FAB);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .c8 .hl{font-weight:700}
+  .c8 .btn{background:var(--a1);color:#fff;border-radius:999px;box-shadow:0 0 0 4px #F9C846}
+
+  /* 09 Recortes de papel */
+  .c9{--bg:#F2EDE4;--ink:#222;--a1:#FF5A5F;--a2:#3D5AFE;--a3:#00C49A;--fh:"Chewy";--fb:"Work Sans";border-radius:4px}
+  .c9 .wm{transform:rotate(-2deg);align-self:flex-start}
+  .c9 .wm b{background:var(--a1);color:#fff;padding:0 10px;display:inline-block;transform:rotate(3deg);box-shadow:3px 4px 0 rgba(0,0,0,.18)}
+  .c9 .hl{background:#fff;padding:6px 12px;align-self:flex-start;transform:rotate(1.5deg);box-shadow:2px 3px 0 rgba(0,0,0,.12);position:relative}
+  .c9 .hl::before{content:"";position:absolute;width:60px;height:18px;background:rgba(255,230,120,.8);top:-9px;left:30%;transform:rotate(-4deg)}
+  .c9 .btn{background:var(--a2);color:#fff;transform:rotate(-1deg);box-shadow:3px 4px 0 rgba(0,0,0,.2)}
+
+  /* 10 Bloques */
+  .c10{--bg:#FFFFFF;--ink:#1A1A1A;--a1:#FF3B30;--a2:#FFCC00;--a3:#007AFF;--fh:"Rubik Mono One";--fb:"Rubik";border:3px solid #1A1A1A;border-radius:0}
+  .c10::after{content:"";position:absolute;right:20px;top:20px;width:70px;height:70px;background:
+    linear-gradient(#FF3B30,#FF3B30) 0 0/35px 35px no-repeat,linear-gradient(#FFCC00,#FFCC00) 35px 0/35px 35px no-repeat,
+    linear-gradient(#007AFF,#007AFF) 0 35px/35px 35px no-repeat,linear-gradient(#34C759,#34C759) 35px 35px/35px 35px no-repeat}
+  .c10 .wm{font-size:clamp(26px,3.4vw,40px);line-height:1.05}
+  .c10 .wm b{color:var(--a3)}
+  .c10 .hl{font-size:17px}
+  .c10 .btn{background:var(--a2);color:#1A1A1A;border:3px solid #1A1A1A}
+
+  /* 11 Globos de fiesta */
+  .c11{--bg:#DFF3FF;--ink:#14365C;--a1:#FF5C8A;--a2:#FFB800;--a3:#2EC4B6;--fh:"Baloo 2";--fb:"Baloo 2";border-radius:28px}
+  .c11::before,.c11::after{content:"";position:absolute;width:70px;height:86px;border-radius:50% 50% 48% 48%;top:26px}
+  .c11::before{right:70px;background:#FF5C8A;box-shadow:inset -10px -8px 0 rgba(0,0,0,.08)}
+  .c11::after{right:20px;top:60px;background:#FFB800;box-shadow:inset -10px -8px 0 rgba(0,0,0,.08)}
+  .c11 .wm{font-weight:800}
+  .c11 .wm b{color:var(--a1)}
+  .c11 .hl{font-weight:700}
+  .c11 .btn{background:var(--a3);color:#fff;border-radius:999px;font-weight:700}
+
+  /* 12 Pizarra del cole */
+  .c12{--bg:#2F5D50;--ink:#F4F1E8;--a1:#FFE066;--a2:#FF9EB5;--a3:#8EE3EF;--fh:"Fredericka the Great";--fb:"Patrick Hand";
+    border:12px solid #A0703C;border-radius:6px;box-shadow:inset 0 0 40px rgba(0,0,0,.35)}
+  .c12 .wm b{color:var(--a1)}
+  .c12 .hl{font-size:24px}
+  .c12 .btn{background:transparent;color:var(--a1);border:2px dashed var(--a1);border-radius:10px;font-size:18px}
+
+  /* 13 Stickers */
+  .c13{--bg:#3DC1D3;--ink:#16213E;--a1:#FFFFFF;--a2:#FF6F59;--a3:#FFD23F;--fh:"Titan One";--fb:"Nunito"}
+  .c13 .wm{color:var(--a2);text-shadow:0 0 0 #fff,3px 0 0 #fff,-3px 0 0 #fff,0 3px 0 #fff,0 -3px 0 #fff,3px 3px 0 #fff,-3px -3px 0 #fff,3px -3px 0 #fff,-3px 3px 0 #fff,5px 6px 0 rgba(0,0,0,.18)}
+  .c13 .wm small{color:var(--a3)}
+  .c13 .hl{background:#fff;color:var(--ink);padding:6px 14px;border-radius:999px;align-self:flex-start;transform:rotate(-2deg);box-shadow:3px 4px 0 rgba(0,0,0,.15)}
+  .c13 .btn{background:var(--a3);color:var(--ink);border:4px solid #fff;border-radius:999px;box-shadow:3px 4px 0 rgba(0,0,0,.15)}
+
+  /* 14 Safari */
+  .c14{--bg:#F3F7E4;--ink:#1F3B1C;--a1:#3FA34D;--a2:#F7B32B;--a3:#E07A3F;--fh:"Sniglet";--fb:"Nunito";border-radius:24px}
+  .c14::after{content:"";position:absolute;right:-30px;top:-30px;width:180px;height:180px;
+    background:radial-gradient(ellipse 30px 70px at 50% 50%,#3FA34D 98%,transparent) 30px 10px/90px 160px no-repeat,
+               radial-gradient(ellipse 26px 60px at 50% 50%,#7BC67E 98%,transparent) 90px 40px/80px 140px no-repeat;transform:rotate(25deg)}
+  .c14 .wm{font-weight:800}
+  .c14 .wm b{color:var(--a3)}
+  .c14 .btn{background:var(--a2);color:var(--ink);border-radius:16px;border-bottom:5px solid #C98A12}
+
+  /* 15 Letrero de bodega */
+  .c15{--bg:#FFD23F;--ink:#1B3A8C;--a1:#D7263D;--a2:#FFFFFF;--a3:#1B3A8C;--fh:"Lobster";--fb:"Rubik";border-radius:10px;border:6px double #1B3A8C}
+  .c15 .wm{color:var(--a1);text-shadow:3px 3px 0 #fff,5px 5px 0 var(--ink)}
+  .c15 .wm small{font-family:"Rubik";font-weight:700;color:var(--ink);text-shadow:none;letter-spacing:.2em}
+  .c15 .hl{color:var(--ink)}
+  .c15 .btn{background:var(--a1);color:#fff;border-radius:6px;border:3px solid var(--ink)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Disfraces Kaike · 15 bocetos de branding</h1>
+  <p>Propuesta 1, para niños: de barrio y alegre. Elige un número. También puedes pedir que le cambie los colores al que elijas. El círculo verde es el botón de WhatsApp que irá fijo abajo a la derecha.</p>
+</header>
+
+<main class="grid">
+<!-- plantilla repetida -->
+<article class="card c1">
+  <div class="num">01 · Piñata</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#FFF4D6"><i></i>#FFF4D6</li><li style="--c:#2B1A5A"><i></i>#2B1A5A</li><li style="--c:#FF4FA3"><i></i>#FF4FA3</li><li style="--c:#00B8D9"><i></i>#00B8D9</li><li style="--c:#FFC300"><i></i>#FFC300</li></ul>
+  <p class="fonts">Títulos: Lilita One · Textos: Nunito</p>
+</article>
+
+<article class="card c2">
+  <div class="num">02 · Feria del barrio</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#FFF8EC"><i></i>#FFF8EC</li><li style="--c:#3A1010"><i></i>#3A1010</li><li style="--c:#E63946"><i></i>#E63946</li><li style="--c:#F4A261"><i></i>#F4A261</li><li style="--c:#2A9D8F"><i></i>#2A9D8F</li></ul>
+  <p class="fonts">Títulos: Shrikhand · Textos: Rubik</p>
+</article>
+
+<article class="card c3">
+  <div class="num">03 · Crayola</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#FFFFFF"><i></i>#FFFFFF</li><li style="--c:#1D3557"><i></i>#1D3557</li><li style="--c:#FF6B35"><i></i>#FF6B35</li><li style="--c:#4CC9F0"><i></i>#4CC9F0</li><li style="--c:#80ED99"><i></i>#80ED99</li></ul>
+  <p class="fonts">Títulos: Gochi Hand · Textos: Patrick Hand</p>
+</article>
+
+<article class="card c4">
+  <div class="num">04 · Cómic de superhéroe</div>
+  <div class="wm"><small>Disfraces</small>Kaike</div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#FFE600"><i></i>#FFE600</li><li style="--c:#111111"><i></i>#111111</li><li style="--c:#E4002B"><i></i>#E4002B</li><li style="--c:#0057FF"><i></i>#0057FF</li><li style="--c:#FFFFFF"><i></i>#FFFFFF</li></ul>
+  <p class="fonts">Títulos: Bangers · Textos: Comic Neue</p>
+</article>
+
+<article class="card c5">
+  <div class="num">05 · Caramelo pastel</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#FFF0F5"><i></i>#FFF0F5</li><li style="--c:#5B3A6B"><i></i>#5B3A6B</li><li style="--c:#FF8FB1"><i></i>#FF8FB1</li><li style="--c:#B5EAD7"><i></i>#B5EAD7</li><li style="--c:#C7CEEA"><i></i>#C7CEEA</li></ul>
+  <p class="fonts">Títulos y textos: Fredoka</p>
+</article>
+
+<article class="card c6">
+  <div class="num">06 · Juguetería retro</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#F6E7C8"><i></i>#F6E7C8</li><li style="--c:#4A2C17"><i></i>#4A2C17</li><li style="--c:#E76F24"><i></i>#E76F24</li><li style="--c:#F2B134"><i></i>#F2B134</li><li style="--c:#3E8E7E"><i></i>#3E8E7E</li></ul>
+  <p class="fonts">Títulos: Righteous · Textos: Karla</p>
+</article>
+
+<article class="card c7">
+  <div class="num">07 · Afiche chicha</div>
+  <div class="wm"><small>Disfraces</small>Kaike</div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#FF2E93"><i></i>#FF2E93</li><li style="--c:#111111"><i></i>#111111</li><li style="--c:#FFF200"><i></i>#FFF200</li><li style="--c:#00FF85"><i></i>#00FF85</li><li style="--c:#00D1FF"><i></i>#00D1FF</li></ul>
+  <p class="fonts">Títulos: Bungee · Textos: Archivo Black</p>
+</article>
+
+<article class="card c8">
+  <div class="num">08 · Cuento mágico</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#EDE7FF"><i></i>#EDE7FF</li><li style="--c:#2D1B69"><i></i>#2D1B69</li><li style="--c:#8B5CF6"><i></i>#8B5CF6</li><li style="--c:#F9C846"><i></i>#F9C846</li><li style="--c:#FF8FAB"><i></i>#FF8FAB</li></ul>
+  <p class="fonts">Títulos: Grandstander · Textos: Nunito</p>
+</article>
+
+<article class="card c9">
+  <div class="num">09 · Recortes de papel</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#F2EDE4"><i></i>#F2EDE4</li><li style="--c:#222222"><i></i>#222222</li><li style="--c:#FF5A5F"><i></i>#FF5A5F</li><li style="--c:#3D5AFE"><i></i>#3D5AFE</li><li style="--c:#00C49A"><i></i>#00C49A</li></ul>
+  <p class="fonts">Títulos: Chewy · Textos: Work Sans</p>
+</article>
+
+<article class="card c10">
+  <div class="num">10 · Bloques de juguete</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#FFFFFF"><i></i>#FFFFFF</li><li style="--c:#1A1A1A"><i></i>#1A1A1A</li><li style="--c:#FF3B30"><i></i>#FF3B30</li><li style="--c:#FFCC00"><i></i>#FFCC00</li><li style="--c:#007AFF"><i></i>#007AFF</li><li style="--c:#34C759"><i></i>#34C759</li></ul>
+  <p class="fonts">Títulos: Rubik Mono One · Textos: Rubik</p>
+</article>
+
+<article class="card c11">
+  <div class="num">11 · Globos de fiesta</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#DFF3FF"><i></i>#DFF3FF</li><li style="--c:#14365C"><i></i>#14365C</li><li style="--c:#FF5C8A"><i></i>#FF5C8A</li><li style="--c:#FFB800"><i></i>#FFB800</li><li style="--c:#2EC4B6"><i></i>#2EC4B6</li></ul>
+  <p class="fonts">Títulos y textos: Baloo 2</p>
+</article>
+
+<article class="card c12">
+  <div class="num">12 · Pizarra del cole</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#2F5D50"><i></i>#2F5D50</li><li style="--c:#F4F1E8"><i></i>#F4F1E8</li><li style="--c:#FFE066"><i></i>#FFE066</li><li style="--c:#FF9EB5"><i></i>#FF9EB5</li><li style="--c:#A0703C"><i></i>#A0703C</li></ul>
+  <p class="fonts">Títulos: Fredericka the Great · Textos: Patrick Hand</p>
+</article>
+
+<article class="card c13">
+  <div class="num">13 · Stickers</div>
+  <div class="wm"><small>Disfraces</small>Kaike</div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#3DC1D3"><i></i>#3DC1D3</li><li style="--c:#16213E"><i></i>#16213E</li><li style="--c:#FF6F59"><i></i>#FF6F59</li><li style="--c:#FFD23F"><i></i>#FFD23F</li><li style="--c:#FFFFFF"><i></i>#FFFFFF</li></ul>
+  <p class="fonts">Títulos: Titan One · Textos: Nunito</p>
+</article>
+
+<article class="card c14">
+  <div class="num">14 · Safari</div>
+  <div class="wm"><small>Disfraces</small><b>Kaike</b></div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#F3F7E4"><i></i>#F3F7E4</li><li style="--c:#1F3B1C"><i></i>#1F3B1C</li><li style="--c:#3FA34D"><i></i>#3FA34D</li><li style="--c:#F7B32B"><i></i>#F7B32B</li><li style="--c:#E07A3F"><i></i>#E07A3F</li></ul>
+  <p class="fonts">Títulos: Sniglet · Textos: Nunito</p>
+</article>
+
+<article class="card c15">
+  <div class="num">15 · Letrero de bodega</div>
+  <div class="wm"><small>Disfraces</small>Kaike</div>
+  <h3 class="hl">¿De qué te disfrazas hoy?</h3>
+  <div class="row"><a class="btn">Pídelo por WhatsApp</a><span class="wa" data-wa></span></div>
+  <ul class="pal"><li style="--c:#FFD23F"><i></i>#FFD23F</li><li style="--c:#1B3A8C"><i></i>#1B3A8C</li><li style="--c:#D7263D"><i></i>#D7263D</li><li style="--c:#FFFFFF"><i></i>#FFFFFF</li></ul>
+  <p class="fonts">Títulos: Lobster · Textos: Rubik</p>
+</article>
+</main>
+
+<script>
+  // Ícono de WhatsApp (burbuja + teléfono), igual en todas las tarjetas
+  const ico = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.2-.4.5-.4.8-.4h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.6.7c-.1.1-.1.3 0 .5.6 1.1 1.5 2 2.6 2.6.2.1.4.1.5 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.3.3.3.5 0 .6-.3 1.3-.9 1.6-.6.3-1.4.4-2.4 0-1.6-.6-3-1.8-4-3.2-.9-1.3-1.3-2.4-1.1-3.4.1-.5.3-.9.4-1.1Z" fill="#fff"/></svg>';
+  document.querySelectorAll('[data-wa]').forEach(el => el.innerHTML = ico);
+</script>
+</body>
+</html>

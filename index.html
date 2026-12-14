@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disfraces Kaike · Alquiler de disfraces en San Juan de Amancaes</title>
+<meta name="description" content="Alquiler de disfraces para niños y adultos, desde talla 4 hasta adulto. Desde S/ 15. San Juan de Amancaes, Rímac.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --crema:#FFF4D6; --tinta:#2B1A5A; --fucsia:#FF4FA3; --celeste:#00B8D9; --amarillo:#FFC300; --wa:#25D366;
+  /* Fondos sugeridos (se pueden cambiar aquí) */
+  --bg-catalogo:#E6F5FB;   /* celeste nube (todo el cuerpo) */
+  --bg-faq:#E6F5FB;        /* celeste nube */
+  --celeste:#E6F5FB;
+  --r:24px; --sombra:4px 4px 0 var(--tinta);
+  --ease:cubic-bezier(.65,0,.35,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Nunito",system-ui,sans-serif;color:var(--tinta);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:"Lilita One",sans-serif;font-weight:400;line-height:1.02}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;
+  background:var(--tinta);color:#fff;border:3px solid var(--tinta);box-shadow:4px 4px 0 rgba(43,26,90,.35);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 rgba(43,26,90,.35)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(43,26,90,.35)}
+section{position:relative}
+.sec-pad{padding:110px 0}
+.sec-head{text-align:center;margin-bottom:42px}
+.sec-head h2{font-size:clamp(40px,6vw,72px);margin-top:10px}
+.sec-head h2 b{color:var(--fucsia);font-weight:400}
+.chip{display:inline-block;background:#fff;border:2px solid var(--tinta);border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px}
+
+/* ============ 1 · INICIO (como la referencia de casacas) ============ */
+.hero{position:relative;min-height:min(100svh,940px);overflow:hidden;color:#fff;display:flex;flex-direction:column;padding:22px clamp(20px,3.4vw,52px) 26px;background:#2a2a30}
+.fondos{position:absolute;inset:0;z-index:0}
+.fondos div{position:absolute;inset:0;opacity:0;transition:opacity 1s var(--ease)}
+.fondos div.on{opacity:1}
+.hero>*:not(.fondos){position:relative;z-index:2}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{text-decoration:none;line-height:.9}
+.logo small{display:block;font-weight:800;font-size:11px;letter-spacing:.22em}
+.logo span{font-family:"Lilita One";font-size:34px;color:#fff;text-shadow:3px 3px 0 var(--tinta)}
+.menu{display:flex;gap:4px;background:rgba(0,0,0,.22);border-radius:999px;padding:5px;backdrop-filter:blur(8px)}
+.menu a{text-decoration:none;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;color:#fff;transition:background .2s,color .2s}
+.menu a:hover{background:rgba(255,255,255,.18)}
+.menu a.on{background:#fff;color:var(--tinta)}
+.nav-hueco{width:110px}
+
+.hero-grid{flex:1;display:grid;grid-template-columns:1fr minmax(300px,440px) 1fr;align-items:center;gap:24px}
+.hero-txt h1{font-size:clamp(34px,3.3vw,54px);color:#fff;white-space:nowrap}
+.hero-txt p{font-size:16px;margin:16px 0 26px;max-width:36ch;font-weight:400;opacity:.92;line-height:1.55}
+.btn-blanco{background:#fff;color:var(--tinta);border-color:#fff;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.btn-blanco:hover{box-shadow:0 12px 26px rgba(0,0,0,.3)}
+
+.stage{position:relative;height:min(62vh,560px)}
+.stage .capa{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.stage .flota{height:88%;display:flex;align-items:flex-end;animation:flota 5s ease-in-out infinite}
+.stage img{max-height:100%;width:auto;filter:drop-shadow(0 18px 18px rgba(0,0,0,.28))}
+.stage .sombra{width:58%;height:26px;margin-top:6px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);animation:sombra 5s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-14px)}}
+@keyframes sombra{50%{transform:scale(.82);opacity:.7}}
+
+.hero-side{justify-self:end;text-align:right}
+.hero-side .nombre{font-family:"Lilita One";font-size:26px}
+.hero-side .desde{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.hero-side .precio{font-family:"Lilita One";font-size:clamp(52px,5.4vw,80px);line-height:1;margin-top:4px}
+.hero-side .lbl{font-weight:600;font-size:14px;margin:22px 0 10px;opacity:.9}
+.dots{display:flex;gap:10px;justify-content:flex-end}
+.dots button{width:42px;height:42px;border-radius:50%;border:2px solid rgba(255,255,255,.7);background:var(--c);cursor:pointer;transition:transform .25s var(--ease)}
+.dots button:hover{transform:scale(1.1)}
+.dots button[aria-pressed="true"]{box-shadow:0 0 0 3px rgba(0,0,0,.25),0 0 0 6px #fff}
+
+.hero-foot{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:20px}
+.hero-foot .chip{justify-self:start;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff;font-weight:700}
+.lema{font-family:"Nunito";font-weight:300;font-size:18px;line-height:1.3;text-align:center;letter-spacing:.02em}
+.lema b{font-weight:700}
+.next{justify-self:end;display:flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;font:inherit;color:#fff;text-align:right;margin-right:86px}
+.next small{display:block;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.next b{font-family:"Lilita One";font-weight:400;font-size:17px}
+.next .mini{width:70px;height:80px;display:grid;place-items:end center;transition:transform .3s var(--ease)}
+.next .mini img{max-width:100%;max-height:100%;filter:drop-shadow(0 6px 6px rgba(0,0,0,.35))}
+.next:hover .mini{transform:rotate(-5deg) scale(1.08)}
+
+/* ============ 2 · DISFRACES ============ */
+.disfraces{background:var(--bg-catalogo)}
+.tabs{position:relative;display:flex;margin:0 auto 40px;width:max-content;max-width:100%;border:3px solid var(--tinta);border-radius:999px;padding:5px;background:#fff}
+.tabs button{position:relative;z-index:1;border:0;background:none;font:800 16px "Nunito";color:var(--tinta);padding:12px 30px;border-radius:999px;cursor:pointer;transition:color .3s}
+.tabs button[aria-selected="true"]{color:#fff}
+.tabs .pill{position:absolute;top:5px;bottom:5px;left:5px;border-radius:999px;background:var(--fucsia);box-shadow:2px 2px 0 var(--tinta);transition:transform .45s var(--ease),width .45s var(--ease)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{position:relative;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;border:3px solid var(--tinta);background:#fff;
+  box-shadow:var(--sombra);transition:transform .35s var(--ease),opacity .35s var(--ease),filter .35s var(--ease),box-shadow .35s var(--ease)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,90,.55),transparent 32%,transparent 62%,rgba(43,26,90,.8))}
+.card .top,.card .bot{position:absolute;left:18px;right:18px;z-index:1;color:#fff}
+.card .top{top:16px}
+.card .top h3{font-size:26px;text-shadow:2px 2px 0 rgba(43,26,90,.5)}
+.card .top p{font-size:13px;font-weight:700;opacity:.95;margin-top:2px}
+.card .bot{bottom:16px;display:flex;justify-content:space-between;align-items:flex-end}
+.card .precio{font-family:"Lilita One";font-size:30px;line-height:1}
+.card .precio small{display:block;font-family:"Nunito";font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.card .mas{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--tinta);display:grid;place-items:center;font-size:30px;font-weight:800;text-decoration:none;
+  border:3px solid var(--tinta);transition:transform .25s var(--ease),background .25s}
+.card .mas:hover{background:var(--amarillo);transform:rotate(90deg)}
+@media (hover:hover){
+  .cards:hover .card:not(:hover){opacity:.72;filter:saturate(.75)}
+  .cards .card:hover{transform:translateY(-8px) scale(1.03);box-shadow:8px 10px 0 var(--tinta);z-index:2}
+  .cards .card:hover img{transform:scale(1.06)}
+}
+.cards.swap .card{animation:entra .55s var(--ease) both;animation-delay:calc(var(--i) * 60ms)}
+@keyframes entra{from{opacity:0;transform:translateY(24px) scale(.96)}}
+.nota{text-align:center;margin-top:34px;font-weight:700}
+
+/* ============ 3 · CÓMO ALQUILAR (línea de Edwin + formas libres + circo de fondo) ============ */
+.alquilar{position:relative;background:var(--bg-catalogo);overflow:hidden;padding-top:110px}
+.alquilar .sec-head{position:relative;z-index:3}
+/* Fondo del circo: celeste, suave y poco nítido (como la imagen de las montañas) */
+.fondo{position:absolute;inset:0;z-index:0;pointer-events:none;isolation:isolate}
+
+.fondo img{width:100%;height:100%;object-fit:cover;object-position:center top;
+  filter:grayscale(1) sepia(1) hue-rotate(160deg) saturate(1.6) blur(2.4px) contrast(.6) brightness(1.15);opacity:.6;mix-blend-mode:multiply}
+.fondo::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(ellipse 60% 40% at 30% 30%,rgba(230,245,251,.55),transparent 70%),
+  radial-gradient(ellipse 50% 35% at 70% 65%,rgba(230,245,251,.45),transparent 70%),
+  linear-gradient(180deg,var(--celeste) 0%,rgba(230,245,251,0) 12%,rgba(230,245,251,0) 88%,var(--celeste) 100%)}
+
+/* Lienzo con las mismas proporciones de tu dibujo (768 × 1280) */
+.lienzo{position:relative;z-index:2;height:max(1500px,135vw);max-height:2100px}
+.lienzo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.alquilar .linea{fill:none;stroke:#6f6a86;stroke-width:1.3;vector-effect:non-scaling-stroke}
+.punto{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#9b1238;border:2px solid #2b1a2a;z-index:4}
+.bola{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--fucsia);border:4px solid #fff;box-shadow:0 0 0 10px rgba(255,79,163,.22);z-index:5}
+
+/* Fotos con la forma de tu imagen 2 */
+.foto{position:absolute;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto.a img{object-position:center 30%}
+.foto.c img{object-position:center 0;transform:translateY(7%)}
+.foto.a{left:0;top:11%;width:63%;height:27%;-webkit-mask-image:var(--ma);mask-image:var(--ma)}
+.foto.b{left:42%;top:37%;width:58%;height:30%;-webkit-mask-image:var(--mb);mask-image:var(--mb)}
+.foto.c{left:0;top:65%;width:57%;height:30%;-webkit-mask-image:var(--mc);mask-image:var(--mc)}
+
+/* Texto pequeño junto a cada punto */
+.paso-txt{position:absolute;z-index:4;max-width:330px}
+.paso-txt h3{font-family:"Nunito";font-weight:800;font-size:clamp(14px,1.4vw,20px);letter-spacing:.08em;text-transform:uppercase}
+.paso-txt h3 span{color:var(--fucsia);margin-right:6px}
+.paso-txt ul{list-style:none;margin-top:10px;display:grid;gap:5px;font-size:clamp(12px,1.05vw,15px);color:#4d5a72}
+.paso-txt li b{color:var(--tinta)}
+.paso-txt.t1{left:65%;top:16.5%}
+.paso-txt.t2{left:12%;top:47.5%;max-width:28%}
+.paso-txt.t3{right:13%;top:74.5%;text-align:right;max-width:32%}
+
+/* ============ 4 · PREGUNTAS ============ */
+.faq{background:var(--bg-faq);overflow:hidden;padding:130px 0 150px}
+.faq .lista{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:14px;position:relative;z-index:2}
+.q{border-radius:40px;background:rgba(43,26,90,.07);border:2px solid transparent;transition:background .35s var(--ease),border-color .35s,box-shadow .35s}
+.q.open{background:#fff;border-color:var(--tinta);box-shadow:var(--sombra)}
+.q button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 10px 10px 30px;font-weight:800;font-size:19px}
+.q button:focus-visible{outline:3px solid var(--fucsia);border-radius:40px}
+.q .ico{flex:none;width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:28px;font-weight:700;transition:transform .35s var(--ease),background .35s}
+.q.open .ico{background:var(--amarillo);transform:rotate(45deg)}
+.q .resp{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.q.open .resp{grid-template-rows:1fr}
+.q .resp>div{overflow:hidden}
+.q .resp p{padding:0 90px 24px 30px;font-size:17px;line-height:1.6}
+.deco{position:absolute;z-index:1;pointer-events:none;filter:drop-shadow(0 14px 14px rgba(43,26,90,.18));animation:balanceo 6s ease-in-out infinite}
+.deco.d1{left:-28px;top:-18px;width:clamp(130px,15vw,230px);--r:-14deg}
+.deco.d2{right:-20px;top:-10px;width:clamp(150px,17vw,250px);--r:10deg;animation-delay:-2s}
+.deco.d3{left:-24px;bottom:-14px;width:clamp(130px,14vw,210px);--r:12deg;animation-delay:-4s}
+.deco.d4{right:-30px;bottom:-30px;width:clamp(120px,13vw,200px);--r:-10deg;animation-delay:-1s}
+@keyframes balanceo{0%,100%{transform:rotate(var(--r)) translateY(0)}50%{transform:rotate(calc(var(--r) * -.4)) translateY(-10px)}}
+
+/* ============ 5 · PIE ============ */
+footer{background:var(--tinta);color:#fff;padding:90px 0 40px;position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:30px;
+  background:radial-gradient(circle at 15px 0,var(--bg-faq) 15px,transparent 16px) 0 0/30px 30px repeat-x}
+.pie-ancho{padding-inline:clamp(20px,3.4vw,52px)}
+.pie{display:grid;grid-template-columns:minmax(260px,1.4fr) repeat(4,auto);gap:40px clamp(28px,4vw,64px);align-items:start;justify-content:space-between}
+.pie .logo span{font-size:64px;color:var(--fucsia);text-shadow:4px 4px 0 #000}
+.pie .marca p{margin:16px 0 22px;max-width:32ch;font-size:16px;line-height:1.6;opacity:.85}
+.pie .btn{background:var(--amarillo);color:var(--tinta);border-color:var(--amarillo)}
+.col h4{font-family:"Nunito";font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--amarillo);margin-bottom:14px}
+.col p,.col a{display:block;font-size:15px;line-height:1.7;opacity:.88;text-decoration:none}
+.col a:hover{opacity:1;text-decoration:underline}
+.mapa-fila{display:grid;grid-template-columns:auto 1fr;padding-right:90px;gap:24px;align-items:center;margin-top:54px}
+.mapa{border-radius:var(--r);overflow:hidden;border:4px solid #fff;height:280px;background:#3c2b70}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+.mapa-txt{max-width:300px;order:-1}
+.mapa-txt h3{font-size:34px;margin-bottom:12px}
+.mapa-txt h3 b{color:var(--amarillo);font-weight:400}
+.mapa-txt p{opacity:.85;margin-bottom:18px;line-height:1.5}
+.legal{padding-right:90px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15);font-size:14px;opacity:.75}
+
+/* ============ WhatsApp flotante (circular) ============ */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:50;width:64px;height:64px;border-radius:50%;background:var(--wa);display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .25s var(--ease)}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);z-index:-1;animation:pulso 2.4s ease-out infinite}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:34px;height:34px}
+@keyframes pulso{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.7);opacity:0}}
+
+/* ============ CELULAR ============ */
+@media (max-width:900px){
+  .menu,.nav-hueco{display:none}
+  .hero{min-height:auto}
+  .hero-grid{grid-template-columns:1fr;text-align:center;gap:14px;margin-top:26px}
+  .hero-txt h1{white-space:normal;font-size:clamp(32px,8.6vw,44px)}
+  .hero-txt p{margin-inline:auto}
+  .stage{height:340px}
+  .hero-side{justify-self:center;text-align:center}
+  .dots{justify-content:center}
+  .hero-foot{grid-template-columns:1fr;justify-items:center;text-align:center;margin-top:20px}
+  .hero-foot .chip{justify-self:center}
+  .next{justify-self:center;margin-right:0}
+  .cards{grid-template-columns:repeat(2,1fr);gap:14px}
+  .card .top{left:12px;right:12px;top:12px}.card .bot{left:12px;right:12px;bottom:12px}
+  .card .top h3{font-size:19px}.card .top p{display:none}
+  .card .precio{font-size:22px}.card .mas{width:38px;height:38px;font-size:24px}
+  .tabs button{padding:10px 16px;font-size:15px}
+  .lienzo{height:1850px}
+  .foto.a{top:9%;width:86%;height:19%}
+  .foto.b{left:14%;top:39%;width:86%;height:19%}
+  .foto.c{top:68%;width:86%;height:19%}
+  .paso-txt{max-width:none}
+  .paso-txt.t1{left:38%;right:5%;top:29%}
+  .paso-txt.t2{left:13%;right:20%;top:59.5%;max-width:none}
+  .paso-txt.t3{left:6%;right:36%;top:88%;max-width:none;text-align:left}
+  .q button{font-size:17px;padding-left:22px}
+  .q .resp p{padding:0 22px 20px}
+  .deco.d1{width:96px;left:-26px;top:-10px}.deco.d2{width:104px;right:-22px;top:-4px}
+  .deco.d3{width:92px;left:-22px;bottom:-14px}.deco.d4{width:90px;right:-24px;bottom:-22px}
+  .pie{grid-template-columns:1fr 1fr;gap:30px}
+  .pie .marca{grid-column:1/-1}
+  .mapa-fila{grid-template-columns:1fr;padding-right:0}
+  .pie .logo span{font-size:52px}
+  .sec-pad{padding:80px 0}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ===================== 1 · INICIO ===================== -->
+<section class="hero" id="inicio">
+  <div class="fondos" id="fondos"></div>
+
+  <div class="nav">
+    <a class="logo" href="#inicio"><small>DISFRACES</small><span>Kaike</span></a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#inicio" class="on">Inicio</a><a href="#disfraces">Disfraces</a><a href="#alquilar">Cómo alquilar</a><a href="#preguntas">Preguntas</a><a href="#ubicacion">Ubicación</a>
+    </nav>
+    <span class="nav-hueco"></span>
+  </div>
+
+  <div class="hero-grid">
+    <div class="hero-txt">
+      <span class="eyebrow">Alquiler de disfraces</span>
+      <h1>¡Disfrázate y que<br>empiece la fiesta!</h1>
+      <p>Disfraces bonitos para niños y grandes, de la talla 4 hasta adulto. Elige el tuyo y pídelo por WhatsApp.</p>
+      <a class="btn btn-blanco" id="hero-cta" href="#" target="_blank" rel="noopener">Pídelo por WhatsApp →</a>
+    </div>
+
+    <div class="stage" id="stage" aria-live="polite"></div>
+
+    <div class="hero-side">
+      <div class="nombre" id="h-nombre"></div>
+      <div class="desde">alquiler</div>
+      <div class="precio" id="h-precio"></div>
+      <div class="lbl">Elige un disfraz:</div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+
+  <div class="hero-foot">
+    <span class="chip">Talla 4 a adulto · desde S/ 15</span>
+    <div class="lema">Alquiler de disfraces<br><b>en San Juan de Amancaes</b></div>
+    <button class="next" id="next" type="button" aria-label="Ver el siguiente disfraz">
+      <span><small>Siguiente</small><b id="next-nombre"></b></span>
+      <span class="mini"><img id="next-img" src="" alt=""></span>
+    </button>
+  </div>
+</section>
+
+<!-- ===================== 2 · DISFRACES ===================== -->
+<section class="disfraces sec-pad" id="disfraces">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Nuestro catálogo</span>
+      <h2>Elige tu <b>disfraz</b></h2>
+    </div>
+    <div class="tabs" role="tablist" id="tabs">
+      <span class="pill" id="pill"></span>
+      <button role="tab" aria-selected="true" data-cat="ninos">Niños</button>
+      <button role="tab" aria-selected="false" data-cat="halloween">Halloween</button>
+      <button role="tab" aria-selected="false" data-cat="navidad">Navidad</button>
+    </div>
+    <div class="cards" id="cards"></div>
+    <p class="nota">¿No ves el que buscas? Escríbenos: tenemos más modelos en la tienda.</p>
+  </div>
+</section>
+
+<!-- ===================== 3 · CÓMO ALQUILAR ===================== -->
+<section class="alquilar" id="alquilar">
+  <div class="fondo"><img src="assets/fondos/circo.webp" alt=""></div>
+  <div class="wrap sec-head"><span class="eyebrow">Cómo alquilar</span><h2>Así de <b>fácil</b></h2></div>
+
+  <div class="lienzo" id="lienzo">
+    <svg viewBox="0 0 768 1280" preserveAspectRatio="none" aria-hidden="true">
+      <path class="linea" id="trazo" d="M483 195 C600 197 680 212 728 288 C755 330 752 362 650 402 C510 455 250 478 160 528 C110 553 90 575 85 588 C55 625 62 700 200 762 C350 830 580 860 678 931 C722 952 738 990 726 1020 C700 1080 560 1118 480 1145 C428 1162 468 1186 475 1196 C479 1205 471 1210 467 1217"/>
+    </svg>
+
+    <div class="foto a"><img loading="lazy" src="assets/pinterest/ninos-07.jpg" alt="Niño disfrazado de explorador con globos"></div>
+    <div class="foto b"><img loading="lazy" src="assets/pinterest/ninos-05.jpg" alt="Niño disfrazado de bombero"></div>
+    <div class="foto c"><img loading="lazy" src="assets/pinterest/ninos-04.jpg" alt="Niños disfrazados de vaquera y vaquero"></div>
+
+    <span class="punto" data-x="483" data-y="195"></span>
+    <span class="punto" data-x="85" data-y="588"></span>
+    <span class="punto" data-x="678" data-y="931"></span>
+    <span class="punto" data-x="467" data-y="1217"></span>
+    <span class="bola" id="bola"></span>
+
+    <div class="paso-txt t1"><h3><span>01</span>Elige tu disfraz</h3><ul><li><b>Tallas:</b> desde la 4 hasta adulto</li><li><b>Precio:</b> desde S/ 15</li><li><b>Dónde:</b> en la tienda o por WhatsApp</li></ul></div>
+    <div class="paso-txt t2"><h3><span>02</span>Deja tu DNI</h3><ul><li><b>Garantía:</b> tu DNI físico</li><li><b>Se queda:</b> mientras usas el disfraz</li><li><b>Lo recoges:</b> cuando lo devuelves</li></ul></div>
+    <div class="paso-txt t3"><h3><span>03</span>Disfruta y devuélvelo</h3><ul><li><b>Días:</b> los que necesites, hasta 1 semana</li><li><b>Si te pasas:</b> solo te avisamos</li><li><b>Horario:</b> de 7 a. m. a 3 p. m.</li></ul></div>
+  </div>
+</section>
+
+<!-- ===================== 4 · PREGUNTAS ===================== -->
+<section class="faq" id="preguntas">
+  <!-- PNG provisionales (Pinterest, fondo quitado). Se cambian por los de Nano Banana. -->
+  <img class="deco d1" src="assets/png/gorro-payaso.png" alt="" aria-hidden="true">
+  <img class="deco d2" src="assets/png/corona.png" alt="" aria-hidden="true">
+  <img class="deco d3" src="assets/png/gorro-fiesta.png" alt="" aria-hidden="true">
+  <img class="deco d4" src="assets/png/gorro-princesa.png" alt="" aria-hidden="true">
+
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">¿Tienes dudas?</span>
+      <h2>Preguntas <b>frecuentes</b></h2>
+    </div>
+    <div class="lista" id="faq">
+      <div class="q open"><button aria-expanded="true">¿Qué necesito para alquilar un disfraz?<span class="ico">+</span></button><div class="resp"><div><p>Solo tu DNI físico. Se queda con nosotros como garantía y te lo devolvemos cuando traes el disfraz.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">¿Qué tallas tienen?<span class="ico">+</span></button><div class="resp"><div><p>Desde la talla 4 hasta adulto. Si no sabes la talla, ven con el niño y se lo probamos.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">¿Cuánto cuesta el alquiler?<span class="ico">+</span></button><div class="resp"><div><p>Depende del modelo: los económicos cuestan S/ 15 o S/ 16, el alquiler estándar S/ 20, y otros modelos S/ 22 o S/ 23.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">¿Por cuántos días lo puedo alquilar?<span class="ico">+</span></button><div class="resp"><div><p>Por los días que necesites, hasta una semana. Si te pasas un poco, no hay multa: solo te avisamos.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">¿En qué horario atienden?<span class="ico">+</span></button><div class="resp"><div><p>De 7 a. m. a 3 p. m. Escríbenos por WhatsApp antes de venir y te confirmamos si el disfraz está disponible.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 5 · PIE ===================== -->
+<footer id="ubicacion">
+  <div class="pie-ancho">
+    <div class="pie">
+      <div class="marca">
+        <a class="logo" href="#inicio"><small>DISFRACES</small><span>Kaike</span></a>
+        <p>Alquiler de disfraces para niños y grandes, de la talla 4 hasta adulto. Cumpleaños, actuaciones, Halloween y Navidad.</p>
+        <a class="btn" href="https://wa.me/51963500423?text=Hola%2C%20quiero%20alquilar%20un%20disfraz" target="_blank" rel="noopener">Escríbenos por WhatsApp →</a>
+      </div>
+      <div class="col"><h4>Visítanos</h4><p>Mz 3 Lote 31</p><p>San Juan de Amancaes</p><p>Rímac, Lima</p></div>
+      <div class="col"><h4>Horario</h4><p>De 7 a. m. a 3 p. m.</p><h4 style="margin-top:22px">Para alquilar</h4><p>Solo tu DNI físico</p></div>
+      <div class="col"><h4>Contacto</h4><a href="https://wa.me/51963500423" target="_blank" rel="noopener">WhatsApp: 963 500 423</a><a href="tel:+51963500423">Llamadas: 963 500 423</a><h4 style="margin-top:22px">Precios</h4><p>Desde S/ 15</p></div>
+      <div class="col"><h4>Secciones</h4><a href="#inicio">Inicio</a><a href="#disfraces">Disfraces</a><a href="#alquilar">Cómo alquilar</a><a href="#preguntas">Preguntas</a></div>
+    </div>
+
+    <div class="mapa-fila">
+      <div class="mapa">
+        <iframe title="Mapa de Disfraces Kaike" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=-12.015025,-77.027170&z=18&output=embed"></iframe>
+      </div>
+      <div class="mapa-txt">
+        <h3>¡Te esperamos en la <b>tienda</b>!</h3>
+        <p>Escríbenos antes de venir y te confirmamos si tu disfraz está disponible.</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=-12.015025%2C-77.027170" target="_blank" rel="noopener">Cómo llegar →</a>
+      </div>
+    </div>
+
+    <div class="legal"><span>© 2026 Disfraces Kaike · Alquiler de disfraces</span><span>San Juan de Amancaes, Rímac</span></div>
+  </div>
+</footer>
+
+<!-- Botón circular de WhatsApp (siempre abajo a la derecha) -->
+<a class="wa-float" href="https://wa.me/51963500423?text=Hola%2C%20quiero%20alquilar%20un%20disfraz" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.2-.4.5-.4.8-.4h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.6.7c-.1.1-.1.3 0 .5.6 1.1 1.5 2 2.6 2.6.2.1.4.1.5 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.3.3.3.5 0 .6-.3 1.3-.9 1.6-.6.3-1.4.4-2.4 0-1.6-.6-3-1.8-4-3.2-.9-1.3-1.3-2.4-1.1-3.4.1-.5.3-.9.4-1.1Z" fill="#fff"/></svg>
+</a>
+
+<script>
+const WA = t => "https://wa.me/51963500423?text=" + encodeURIComponent(t);
+const IMG = f => "assets/pinterest/" + f + ".jpg";
+
+/* ---------- 1 · INICIO: cambio de disfraz (fondo del color del disfraz, con grises) ---------- */
+const slides = [
+  { png:"pirata",  nombre:"Pirata",  precio:22, dot:"#4a4a52", fondo:"radial-gradient(ellipse 60% 65% at 50% 52%, #7a7a84 0%, #4a4a52 45%, #26262c 100%)" },
+  { png:"mapache", nombre:"Mapache", precio:20, dot:"#d0681e", fondo:"radial-gradient(ellipse 60% 65% at 50% 52%, #e08a3c 0%, #b85a1c 45%, #4e2e1e 100%)" },
+  { png:"duende",  nombre:"Duende",  precio:16, dot:"#c42a32", fondo:"radial-gradient(ellipse 60% 65% at 50% 52%, #e2545a 0%, #a8222a 45%, #4a1418 100%)" }
+];
+const PNG = n => "assets/png/" + n + ".png";
+const stage = document.getElementById("stage"), dots = document.getElementById("dots"), fondos = document.getElementById("fondos");
+let actual = 0, ocupado = false, auto;
+slides.forEach((s,k) => {
+  new Image().src = PNG(s.png);
+  const f = document.createElement("div"); f.style.background = s.fondo; if (k === 0) f.className = "on"; fondos.appendChild(f);
+  const b = document.createElement("button");
+  b.type = "button"; b.style.setProperty("--c", s.dot); b.setAttribute("aria-label", "Ver " + s.nombre);
+  b.onclick = () => { ir(k); reiniciar(); };
+  dots.appendChild(b);
+});
+function capa(s){
+  const d = document.createElement("div"); d.className = "capa";
+  d.innerHTML = `<div class="flota"><img src="${PNG(s.png)}" alt="Disfraz de ${s.nombre}"></div><div class="sombra"></div>`;
+  return d;
+}
+function pintarTexto(i){
+  const s = slides[i], n = slides[(i+1)%slides.length];
+  [...fondos.children].forEach((f,k)=>f.classList.toggle("on", k===i));
+  document.getElementById("h-nombre").textContent = s.nombre;
+  document.getElementById("h-precio").textContent = "S/ " + s.precio;
+  document.getElementById("hero-cta").href = WA(`Hola, quiero alquilar el disfraz de ${s.nombre}`);
+  document.getElementById("next-nombre").textContent = n.nombre;
+  document.getElementById("next-img").src = PNG(n.png);
+  dots.querySelectorAll("button").forEach((b,k)=>b.setAttribute("aria-pressed", k===i));
+}
+stage.appendChild(capa(slides[0])); pintarTexto(0);
+function ir(i){
+  if (i === actual || ocupado) return;
+  ocupado = true;
+  const vieja = stage.lastElementChild, nueva = capa(slides[i]);
+  stage.appendChild(nueva);
+  const e = { duration: 950, easing: "cubic-bezier(.65,0,.35,1)", fill: "forwards" };
+  // la actual sube y se va hacia la izquierda; la nueva sale desde la miniatura (abajo a la derecha)
+  vieja.animate([{ transform:"none", opacity:1 }, { transform:"translate(-70%,-45%) scale(.35)", opacity:0 }], e);
+  nueva.animate([{ transform:"translate(85%,60%) scale(.18)", opacity:0 }, { transform:"none", opacity:1 }], e)
+       .onfinish = () => { vieja.remove(); nueva.getAnimations().forEach(a=>a.cancel()); ocupado = false; };
+  actual = i; pintarTexto(i);
+}
+document.getElementById("next").onclick = () => { ir((actual+1)%slides.length); reiniciar(); };
+function reiniciar(){ clearInterval(auto); auto = setInterval(()=>ir((actual+1)%slides.length), 5500); }
+reiniciar();
+
+/* ---------- 2 · DISFRACES: 6 por pestaña (2 filas × 3 columnas) ---------- */
+const catalogo = {
+  ninos: [["ninos-01","Pirata",20],["ninos-07","Explorador",20],["ninos-05","Bombero",22],
+          ["ninos-09","Dinosaurio",23],["ninos-12","Príncipe",22],["ninos-04","Vaquera y vaquero",20]],
+  halloween: [["halloween-04","Calaverita rockera",20],["halloween-05","Catrín músico",20],["halloween-07","Gatito negro",15],
+          ["halloween-09","Diablito",16],["halloween-11","Payaso",20],["halloween-06","Zombi",15]],
+  navidad: [["navidad-04","Duendecita",20],["navidad-09","Muñeco de nieve",22],["navidad-05","Arbolitos",16],
+          ["navidad-11","Duende de gala",23],["navidad-01","Galletas de jengibre",22],["navidad-12","Renito",20]]
+};
+const cards = document.getElementById("cards"), tabs = document.getElementById("tabs"), pill = document.getElementById("pill");
+function pintarCards(cat){
+  cards.classList.remove("swap"); void cards.offsetWidth;
+  cards.innerHTML = catalogo[cat].map(([img,nombre,precio],i)=>`
+    <article class="card" style="--i:${i}">
+      <img src="${IMG(img)}" alt="Disfraz de ${nombre}" loading="lazy">
+      <div class="top"><h3>${nombre}</h3><p>Talla 4 a adulto</p></div>
+      <div class="bot"><div class="precio"><small>Alquiler</small>S/ ${precio}</div>
+        <a class="mas" href="${WA("Hola, quiero alquilar el disfraz de " + nombre + " (S/ " + precio + ")")}" target="_blank" rel="noopener" aria-label="Pedir ${nombre} por WhatsApp">+</a></div>
+    </article>`).join("");
+  cards.classList.add("swap");
+}
+function moverPill(b){ pill.style.width = b.offsetWidth + "px"; pill.style.transform = `translateX(${b.offsetLeft - 5}px)`; }
+tabs.querySelectorAll("button").forEach(b => b.onclick = () => {
+  tabs.querySelectorAll("button").forEach(x => x.setAttribute("aria-selected", x===b));
+  moverPill(b); pintarCards(b.dataset.cat);
+});
+pintarCards("ninos");
+const fijarPill = () => moverPill(tabs.querySelector('[aria-selected="true"]'));
+addEventListener("resize", fijarPill); document.fonts.ready.then(fijarPill); fijarPill();
+
+/* ---------- 3 · CÓMO ALQUILAR ---------- */
+/* Formas de tu imagen 2 (cada una en su propia caja de 100 × 100), con borde difuminado */
+const forma = d => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='-8 -8 116 116' preserveAspectRatio='none'><filter id='f' x='-30%' y='-30%' width='160%' height='160%'><feGaussianBlur stdDeviation='3.4'/></filter><path filter='url(#f)' d='${d}'/></svg>`)}")`;
+const L = document.getElementById("lienzo");
+// A: arriba a la izquierda — borde superior ondulado, panza redonda a la derecha, base inclinada
+L.style.setProperty("--ma", forma("M-12 14 C2 6 18 4 30 6 C36 7 40 15 46 13 C56 6 66 3 76 10 C86 16 92 32 97 46 C101 62 92 74 78 82 C64 90 52 97 44 95 C30 92 14 91 -12 94 Z"));
+// B: al medio a la derecha — techo plano, lado izquierdo redondo, cola que baja a la derecha
+L.style.setProperty("--mb", forma("M10 4 C30 1 60 0 82 2 C92 3 100 6 112 8 L112 99 C96 100 84 97 74 90 C64 80 50 72 30 71 C14 70 2 66 1 50 C0 30 2 10 10 4 Z"));
+// C: abajo a la izquierda — hombro hundido arriba, lado derecho redondo, punta que baja
+L.style.setProperty("--mc", forma("M-12 2 C10 4 30 16 47 23 C60 20 76 20 90 30 C100 42 100 62 94 74 C86 88 70 98 52 100 C38 98 24 92 12 84 C4 76 -2 66 -12 50 Z"));
+
+const trazo = document.getElementById("trazo"), bola = document.getElementById("bola");
+const largo = trazo.getTotalLength();
+const enPantalla = p => ({ x: p.x / 768 * L.clientWidth, y: p.y / 1280 * L.clientHeight });
+function ubicar(){
+  L.querySelectorAll(".punto").forEach(s => { const q = enPantalla({x:+s.dataset.x, y:+s.dataset.y}); s.style.left = q.x+"px"; s.style.top = q.y+"px"; });
+  mover();
+}
+function mover(){
+  const R = L.getBoundingClientRect();
+  const t = Math.max(0, Math.min(1, (innerHeight*0.55 - R.top - R.height*0.15) / (R.height*0.8)));
+  const q = enPantalla(trazo.getPointAtLength(t * largo));
+  bola.style.left = q.x+"px"; bola.style.top = q.y+"px";
+}
+addEventListener("scroll", mover, {passive:true});
+addEventListener("resize", ubicar);
+ubicar();
+addEventListener("load", ubicar);
+
+/* ---------- 4 · PREGUNTAS: acordeón ---------- */
+document.querySelectorAll("#faq .q button").forEach(b => b.onclick = () => {
+  const q = b.parentElement, abrir = !q.classList.contains("open");
+  document.querySelectorAll("#faq .q").forEach(x => { x.classList.remove("open"); x.querySelector("button").setAttribute("aria-expanded", false); });
+  if (abrir){ q.classList.add("open"); b.setAttribute("aria-expanded", true); }
+});
+
+/* ---------- Menú: marca la sección visible ---------- */
+const links = [...document.querySelectorAll(".menu a")];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
+}), { rootMargin:"-45% 0px -50% 0px" });
+["inicio","disfraces","alquilar","preguntas","ubicacion"].forEach(id => io.observe(document.getElementById(id)));
+</script>
+</body>
+</html>

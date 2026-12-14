@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disfraces Kaike · 2 bocetos de «Cómo alquilar»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--tinta:#2B1A5A;--fucsia:#FF4FA3;--amarillo:#FFC300;--celeste-fondo:#E6F5FB;--ease:cubic-bezier(.65,0,.35,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Nunito",sans-serif;color:var(--tinta);background:var(--celeste-fondo);overflow-x:hidden}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h2{font-family:"Lilita One";font-weight:400;line-height:1.02}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.sec-head{text-align:center;margin-bottom:42px;position:relative;z-index:2}
+.sec-head h2{font-size:clamp(40px,6vw,72px);margin-top:10px}
+.sec-head h2 b{color:var(--fucsia);font-weight:400}
+
+/* Cartel de boceto (solo para esta página de prueba) */
+.cartel{position:relative;z-index:5;background:var(--tinta);color:#fff;text-align:center;padding:26px 20px}
+.cartel b{font-family:"Lilita One";font-weight:400;font-size:30px;color:var(--amarillo)}
+.cartel p{opacity:.85;margin-top:4px}
+
+/* ====== Sección (igual que en la web, con fondo celeste) ====== */
+.alquilar{position:relative;background:var(--celeste-fondo);overflow:hidden;padding:110px 0 160px}
+.ruta{position:relative;z-index:1}
+.ruta svg.camino{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:3}
+.camino path{fill:none;stroke:var(--tinta);stroke-width:1.6;stroke-dasharray:2 6;stroke-linecap:round;opacity:.75}
+.camino .bola{fill:var(--fucsia);stroke:#fff;stroke-width:4}
+.camino .halo{fill:rgba(255,79,163,.22)}
+.etapa{position:relative;display:grid;grid-template-columns:56% 44%;align-items:center;min-height:470px}
+.etapa + .etapa{margin-top:-40px}
+.etapa.inv{grid-template-columns:44% 56%}
+.etapa.inv .foto{order:2}
+.etapa.inv .txt{padding-left:clamp(60px,9vw,140px)}
+.etapa.inv .pin{left:clamp(60px,9vw,140px)}
+.foto{height:470px;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;transform:scale(.94);opacity:.5;transition:transform 1s var(--ease),opacity 1s var(--ease)}
+.foto img{width:100%;height:100%;object-fit:cover}
+.etapa.on .foto{transform:none;opacity:1}
+.f1{-webkit-mask-image:var(--m1);mask-image:var(--m1)}
+.f2{-webkit-mask-image:var(--m2);mask-image:var(--m2)}
+.f3{-webkit-mask-image:var(--m3);mask-image:var(--m3)}
+.etapa .txt{padding:0 clamp(24px,5vw,80px);position:relative;opacity:.35;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.etapa.on .txt{opacity:1;transform:none}
+.pin{position:absolute;left:clamp(24px,5vw,80px);top:-38px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--fucsia)}
+.etapa .txt h3{font-family:"Nunito";font-weight:800;font-size:20px;letter-spacing:.08em;text-transform:uppercase}
+.etapa .txt h3 span{color:var(--fucsia);margin-right:6px}
+.etapa .txt ul{list-style:none;margin-top:12px;display:grid;gap:6px;font-size:15px;color:#4d5a72}
+.etapa .txt li b{color:var(--tinta);font-weight:700}
+
+/* ====== Paisaje difuminado de fondo (como las montañas y árboles de la referencia) ====== */
+.escena{position:absolute;inset:0;z-index:0;pointer-events:none}
+.escena svg{position:absolute;display:block}
+.escena .lejos{fill:#BCDDEB}
+.escena .cerca{fill:#A6D0E3}
+.escena .claro{fill:#D3EAF4}
+.escena .linea{fill:none;stroke:#A6D0E3;stroke-width:4;stroke-linecap:round}
+.escena .difuso{filter:blur(1.5px)}
+.bruma{position:absolute;inset:0;z-index:0;pointer-events:none;background:
+  radial-gradient(ellipse 38% 16% at 72% 24%,rgba(255,255,255,.75),transparent 70%),
+  radial-gradient(ellipse 34% 14% at 22% 58%,rgba(255,255,255,.65),transparent 70%),
+  radial-gradient(ellipse 45% 12% at 70% 88%,rgba(255,255,255,.7),transparent 70%),
+  linear-gradient(180deg,transparent 80%,rgba(230,245,251,.9))}
+
+/* Boceto 1 · Castillo de cuento */
+.b1 .castillo{right:-3%;top:-30px;width:min(46vw,640px);height:auto}
+.b1 .globos{left:1%;top:47%;width:min(26vw,340px)}
+.b1 .guirnalda{left:0;top:43%;width:46%}
+.b1 .colinas{left:0;bottom:0;width:100%;height:260px}
+.b1 .carpa{right:12%;bottom:70px;width:min(22vw,300px)}
+
+/* Boceto 2 · Feria del barrio */
+.b2 .rueda{right:-6%;top:-60px;width:min(48vw,660px)}
+.b2 .carrusel{left:2%;top:46%;width:min(28vw,360px)}
+.b2 .casas{left:0;bottom:0;width:100%;height:240px}
+.b2 .guirnalda2{left:0;bottom:160px;width:100%;height:120px}
+
+@media (max-width:900px){
+  .etapa,.etapa.inv{grid-template-columns:1fr;min-height:0}
+  .etapa + .etapa{margin-top:30px}
+  .etapa.inv .foto{order:0}
+  .foto{height:300px}
+  .etapa .txt{padding:46px 28px 0 44px}
+  .etapa.inv .txt{padding-left:44px}
+  .pin,.etapa.inv .pin{left:44px;top:20px}
+  .b1 .castillo,.b2 .rueda{width:70vw;top:10px;opacity:.8}
+  .b1 .globos,.b2 .carrusel{width:46vw}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= BOCETO 1 ================= -->
+<div class="cartel"><b>Boceto 1 · Castillo de cuento</b><p>Arriba a la derecha, un castillo grande que sube hasta el título. Al medio, globos y banderines. Abajo, colinas con una carpa de circo.</p></div>
+<section class="alquilar b1">
+  <div class="escena difuso">
+    <svg class="castillo" viewBox="0 0 400 520" aria-hidden="true">
+      <g class="lejos">
+        <rect x="20" y="230" width="80" height="290"/><polygon points="8,234 60,110 112,234"/><path d="M60 110 v-34 l26 9 -26 9z"/>
+        <rect x="300" y="190" width="80" height="330"/><polygon points="288,194 340,60 392,194"/><path d="M340 60 v-34 l26 9 -26 9z"/>
+        <rect x="90" y="300" width="220" height="220"/>
+        <path d="M90 300 v-24 h22 v24 h22 v-24 h22 v24 h22 v-24 h22 v24 h22 v-24 h22 v24 h22 v-24 h22 v24 h22 v-24 h22 v24z"/>
+        <rect x="158" y="150" width="84" height="160"/><polygon points="146,154 200,14 254,154"/><path d="M200 14 v-14 l26 9 -26 9z"/>
+      </g>
+      <g class="claro">
+        <path d="M175 520 v-70 a25 25 0 0 1 50 0 v70z"/>
+        <path d="M48 300 v-26 a12 12 0 0 1 24 0 v26z"/><path d="M328 270 v-26 a12 12 0 0 1 24 0 v26z"/><path d="M188 230 v-30 a12 12 0 0 1 24 0 v30z"/>
+        <path d="M130 380 v-24 a10 10 0 0 1 20 0 v24z"/><path d="M250 380 v-24 a10 10 0 0 1 20 0 v24z"/>
+      </g>
+    </svg>
+    <svg class="guirnalda" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true">
+      <path class="linea" d="M0 40 Q150 110 300 40"/>
+      <g class="cerca"><polygon points="18,53 42,53 30,83"/><polygon points="63,66 87,66 75,96"/><polygon points="108,74 132,74 120,104"/><polygon points="153,75 177,75 165,105"/><polygon points="198,69 222,69 210,99"/><polygon points="243,58 267,58 255,88"/></g>
+    </svg>
+    <svg class="globos" viewBox="0 0 300 380" aria-hidden="true">
+      <g class="linea" style="stroke-width:2"><path d="M90 170 Q110 260 150 370"/><path d="M170 130 Q160 250 150 370"/><path d="M240 190 Q200 280 150 370"/><path d="M60 250 Q100 320 150 370"/></g>
+      <g class="cerca"><ellipse cx="90" cy="110" rx="52" ry="62"/><ellipse cx="240" cy="135" rx="46" ry="56"/><ellipse cx="60" cy="205" rx="38" ry="46"/></g>
+      <g class="lejos"><ellipse cx="170" cy="70" rx="56" ry="66"/></g>
+    </svg>
+    <svg class="colinas" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+      <path class="lejos" d="M0 260 V150 C200 90 380 120 560 160 C760 205 900 110 1100 120 C1260 130 1360 170 1440 160 V260Z"/>
+      <path class="cerca" d="M0 260 V210 C240 180 420 220 640 230 C900 242 1100 190 1440 220 V260Z"/>
+    </svg>
+    <svg class="carpa" viewBox="0 0 260 230" aria-hidden="true">
+      <polygon class="cerca" points="6,226 130,46 254,226"/>
+      <g class="claro"><polygon points="130,46 84,226 104,226"/><polygon points="130,46 156,226 176,226"/><polygon points="130,46 220,226 236,226"/><polygon points="130,46 30,226 44,226"/></g>
+      <path class="cerca" d="M130 46 v-36 l30 11 -30 11z"/><path class="lejos" d="M110 226 v-50 a20 20 0 0 1 40 0 v50z"/>
+    </svg>
+  </div>
+  <div class="bruma"></div>
+
+  <div class="wrap sec-head"><span class="eyebrow">Cómo alquilar</span><h2>Así de <b>fácil</b></h2></div>
+  <div class="ruta" data-ruta></div>
+</section>
+
+<!-- ================= BOCETO 2 ================= -->
+<div class="cartel"><b>Boceto 2 · Feria del barrio</b><p>Arriba a la derecha, una rueda de la fortuna grande. Al medio, un carrusel. Abajo, las casitas del barrio con banderines.</p></div>
+<section class="alquilar b2">
+  <div class="escena difuso">
+    <svg class="rueda" viewBox="0 0 400 470" aria-hidden="true">
+      <g class="linea" style="stroke-width:12"><path d="M200 200 L105 470 M200 200 L295 470"/></g>
+      <circle cx="200" cy="200" r="170" fill="none" stroke="#BCDDEB" stroke-width="10"/>
+      <circle cx="200" cy="200" r="120" fill="none" stroke="#BCDDEB" stroke-width="4"/>
+      <g stroke="#BCDDEB" stroke-width="5"><line x1="200" y1="200" x2="370" y2="200"/><line x1="200" y1="200" x2="320" y2="320"/><line x1="200" y1="200" x2="200" y2="370"/><line x1="200" y1="200" x2="80" y2="320"/><line x1="200" y1="200" x2="30" y2="200"/><line x1="200" y1="200" x2="80" y2="80"/><line x1="200" y1="200" x2="200" y2="30"/><line x1="200" y1="200" x2="320" y2="80"/></g>
+      <circle class="cerca" cx="200" cy="200" r="28"/>
+      <g class="cerca"><rect x="354" y="204" width="32" height="28" rx="8"/><rect x="304" y="324" width="32" height="28" rx="8"/><rect x="184" y="374" width="32" height="28" rx="8"/><rect x="64" y="324" width="32" height="28" rx="8"/><rect x="14" y="204" width="32" height="28" rx="8"/><rect x="64" y="84" width="32" height="28" rx="8"/><rect x="184" y="34" width="32" height="28" rx="8"/><rect x="304" y="84" width="32" height="28" rx="8"/></g>
+      <rect class="lejos" x="70" y="452" width="260" height="18" rx="6"/>
+    </svg>
+    <svg class="carrusel" viewBox="0 0 300 300" aria-hidden="true">
+      <circle class="cerca" cx="150" cy="14" r="10"/>
+      <polygon class="cerca" points="14,112 150,22 286,112"/>
+      <path class="lejos" d="M14 112 q17 22 34 0 q17 22 34 0 q17 22 34 0 q17 22 34 0 q17 22 34 0 q17 22 34 0 q17 22 34 0 q17 22 34 0z"/>
+      <g class="lejos"><rect x="50" y="120" width="6" height="140"/><rect x="112" y="120" width="6" height="140"/><rect x="182" y="120" width="6" height="140"/><rect x="244" y="120" width="6" height="140"/></g>
+      <g class="cerca"><ellipse cx="53" cy="200" rx="26" ry="13"/><ellipse cx="115" cy="176" rx="26" ry="13"/><ellipse cx="185" cy="210" rx="26" ry="13"/><ellipse cx="247" cy="184" rx="26" ry="13"/></g>
+      <rect class="cerca" x="6" y="258" width="288" height="28" rx="6"/>
+    </svg>
+    <svg class="guirnalda2" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path class="linea" d="M0 20 Q360 100 720 30 Q1080 -30 1440 40"/>
+    </svg>
+    <svg class="casas" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g class="lejos">
+        <rect x="0" y="120" width="150" height="120"/><polygon points="-10,122 75,60 160,122"/>
+        <rect x="170" y="90" width="120" height="150"/><rect x="300" y="140" width="170" height="100"/><polygon points="290,142 385,80 480,142"/>
+        <rect x="490" y="100" width="110" height="140"/><rect x="620" y="130" width="190" height="110"/><polygon points="610,132 715,70 820,132"/>
+        <rect x="830" y="80" width="120" height="160"/><rect x="970" y="130" width="160" height="110"/><polygon points="960,132 1050,74 1140,132"/>
+        <rect x="1150" y="100" width="130" height="140"/><rect x="1290" y="140" width="160" height="100"/><polygon points="1280,142 1365,86 1450,142"/>
+      </g>
+      <g class="claro">
+        <rect x="40" y="160" width="26" height="30"/><rect x="200" y="120" width="22" height="26"/><rect x="240" y="170" width="22" height="26"/>
+        <rect x="350" y="170" width="26" height="30"/><rect x="520" y="140" width="22" height="26"/><rect x="680" y="160" width="26" height="30"/>
+        <rect x="860" y="110" width="22" height="26"/><rect x="900" y="170" width="22" height="26"/><rect x="1010" y="165" width="26" height="30"/>
+        <rect x="1185" y="130" width="22" height="26"/><rect x="1330" y="170" width="26" height="30"/>
+      </g>
+    </svg>
+  </div>
+  <div class="bruma"></div>
+
+  <div class="wrap sec-head"><span class="eyebrow">Cómo alquilar</span><h2>Así de <b>fácil</b></h2></div>
+  <div class="ruta" data-ruta></div>
+</section>
+
+<script>
+/* Pasos (iguales en los dos bocetos) */
+const PASOS = `
+  <svg class="camino" aria-hidden="true"><path class="trazo" d=""/><circle class="halo" r="18"/><circle class="bola" r="10"/></svg>
+  <div class="etapa">
+    <div class="foto f1"><img src="assets/pinterest/ninos-07.jpg" alt="Niño disfrazado de explorador con globos"></div>
+    <div class="txt"><span class="pin"></span><h3><span>01</span>Elige tu disfraz</h3>
+      <ul><li><b>Tallas:</b> desde la 4 hasta adulto</li><li><b>Precio:</b> desde S/ 15</li><li><b>Dónde:</b> en la tienda o por WhatsApp</li></ul></div>
+  </div>
+  <div class="etapa inv">
+    <div class="foto f2"><img src="assets/pinterest/ninos-05.jpg" alt="Niño disfrazado de bombero"></div>
+    <div class="txt"><span class="pin"></span><h3><span>02</span>Deja tu DNI</h3>
+      <ul><li><b>Garantía:</b> tu DNI físico</li><li><b>Se queda:</b> mientras usas el disfraz</li><li><b>Lo recoges:</b> cuando lo devuelves</li></ul></div>
+  </div>
+  <div class="etapa">
+    <div class="foto f3"><img src="assets/pinterest/ninos-04.jpg" alt="Niños disfrazados de vaquera y vaquero"></div>
+    <div class="txt"><span class="pin"></span><h3><span>03</span>Disfruta y devuélvelo</h3>
+      <ul><li><b>Días:</b> los que necesites, hasta 1 semana</li><li><b>Si te pasas:</b> solo te avisamos</li><li><b>Horario:</b> de 7 a. m. a 3 p. m.</li></ul></div>
+  </div>`;
+
+const blob = d => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 470' preserveAspectRatio='none'><filter id='f' x='-20%' y='-20%' width='140%' height='140%'><feGaussianBlur stdDeviation='16'/></filter><path filter='url(#f)' fill='#000' d='${d}'/></svg>`)}")`;
+document.documentElement.style.setProperty("--m1", blob("M-40 70 C90 20 250 10 370 50 C480 90 575 170 550 270 C525 370 420 430 300 425 C190 420 90 450 -40 430 Z"));
+document.documentElement.style.setProperty("--m2", blob("M640 40 C500 10 350 30 250 110 C160 180 50 230 70 320 C90 410 260 445 400 420 C490 405 560 440 640 425 Z"));
+document.documentElement.style.setProperty("--m3", blob("M-40 150 C40 60 170 30 280 80 C390 130 520 150 545 250 C570 360 470 445 330 435 C220 428 100 455 -40 400 Z"));
+
+const rutas = [...document.querySelectorAll("[data-ruta]")].map(ruta => {
+  ruta.innerHTML = PASOS;
+  return { ruta, trazo: ruta.querySelector(".trazo"), bola: ruta.querySelector(".bola"), halo: ruta.querySelector(".halo"), etapas: [...ruta.querySelectorAll(".etapa")], largo: 0 };
+});
+function dibujar(o){
+  const R = o.ruta.getBoundingClientRect(), W = R.width, movil = W < 900;
+  const pts = [...o.ruta.querySelectorAll(".pin")].map(p => { const r = p.getBoundingClientRect(); return { x: r.left - R.left + r.width/2, y: r.top - R.top + r.height/2 }; });
+  let d = `M ${pts[0].x} ${pts[0].y - 110} C ${pts[0].x + 30} ${pts[0].y - 70}, ${pts[0].x} ${pts[0].y - 30}, ${pts[0].x} ${pts[0].y}`;
+  for (let i = 0; i < pts.length - 1; i++){
+    const a = pts[i], b = pts[i+1], dy = b.y - a.y;
+    const lado = movil ? 1 : (a.x > W/2 ? 1 : -1);
+    const borde = lado > 0 ? W * 0.97 : W * 0.03, otro = lado > 0 ? W * 0.15 : W * 0.85;
+    const m = { x: W/2, y: a.y + dy * 0.7 };
+    d += lado > 0 ? ` C ${borde} ${a.y - 24}, ${borde} ${m.y + 10}, ${m.x} ${m.y}` : ` C ${-W*0.05} ${a.y + dy*0.35}, ${W*0.04} ${m.y + 10}, ${m.x} ${m.y}`;
+    d += ` C ${otro} ${m.y - 10}, ${b.x} ${b.y - dy*0.22}, ${b.x} ${b.y}`;
+  }
+  const z = pts[pts.length-1], lz = z.x > W/2 ? 1 : -1;
+  d += ` C ${lz > 0 ? W*0.99 : W*0.01} ${z.y - 50}, ${lz > 0 ? W*0.97 : W*0.03} ${z.y + 220}, ${W*0.55} ${z.y + 290}`;
+  o.trazo.setAttribute("d", d); o.largo = o.trazo.getTotalLength(); mover(o);
+}
+function mover(o){
+  const R = o.ruta.getBoundingClientRect(), centro = innerHeight * 0.55;
+  const t = Math.max(0, Math.min(1, (centro - R.top) / R.height));
+  const p = o.trazo.getPointAtLength(t * o.largo);
+  [o.bola, o.halo].forEach(c => { c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); });
+  o.etapas.forEach(e => { const r = e.getBoundingClientRect(); e.classList.toggle("on", r.top + r.height*0.45 < centro + 60); });
+}
+const todo = () => rutas.forEach(dibujar);
+addEventListener("scroll", () => rutas.forEach(mover), { passive:true });
+addEventListener("resize", todo); addEventListener("load", todo); document.fonts.ready.then(todo); todo();
+</script>
+</body>
+</html>
