@@ -1,4 +1,4 @@
-# Contenido real · Disfraces Kaike
+# Contenido real · Disfraces KAYKE
 
 - Servicio: alquiler de disfraces, desde talla 4 hasta adulto.
 - Precios según modelo:

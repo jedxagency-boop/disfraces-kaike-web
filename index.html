@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Disfraces Kaike · Alquiler de disfraces en San Juan de Amancaes</title>
+<title>Disfraces KAYKE · Alquiler de disfraces en San Juan de Amancaes</title>
 <meta name="description" content="Alquiler de disfraces para niños y adultos, desde talla 4 hasta adulto. Desde S/ 15. San Juan de Amancaes, Rímac.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --crema:#FFF4D6; --tinta:#2B1A5A; --fucsia:#FF4FA3; --celeste:#00B8D9; --amarillo:#FFC300; --wa:#25D366;
-  /* Fondos sugeridos (se pueden cambiar aquí) */
-  --bg-catalogo:#E6F5FB;   /* celeste nube (todo el cuerpo) */
-  --bg-faq:#E6F5FB;        /* celeste nube */
-  --celeste:#E6F5FB;
+  --crema:#FFF4D6; --tinta:#1F0A4D; --fucsia:#FF1F8E; --celeste:#00B4F0; --amarillo:#FFC800; --wa:#25D366;
+  /* Fondos de cada sección (colores fuertes, se pueden cambiar aquí) */
+  --bg-catalogo:#2EC5F5;   /* celeste fuerte */
+  --bg-alquilar:#FFCC1A;   /* amarillo piñata */
+  --bg-faq:#FF3D9A;        /* fucsia */
   --r:24px; --sombra:4px 4px 0 var(--tinta);
   --ease:cubic-bezier(.65,0,.35,1);
 }
@@ -27,7 +27,7 @@ a{color:inherit}
 h1,h2,h3{font-family:"Lilita One",sans-serif;font-weight:400;line-height:1.02}
 .eyebrow{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;
-  background:var(--tinta);color:#fff;border:3px solid var(--tinta);box-shadow:4px 4px 0 rgba(43,26,90,.35);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+  background:var(--tinta);color:#fff;border:3px solid var(--tinta);box-shadow:4px 4px 0 rgba(31,10,77,.35);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 rgba(43,26,90,.35)}
 .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(43,26,90,.35)}
 section{position:relative}
@@ -35,6 +35,7 @@ section{position:relative}
 .sec-head{text-align:center;margin-bottom:42px}
 .sec-head h2{font-size:clamp(40px,6vw,72px);margin-top:10px}
 .sec-head h2 b{color:var(--fucsia);font-weight:400}
+.faq .sec-head h2 b{color:#fff;text-shadow:3px 3px 0 var(--tinta)}
 .chip{display:inline-block;background:#fff;border:2px solid var(--tinta);border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px}
 
 /* ============ 1 · INICIO (como la referencia de casacas) ============ */
@@ -119,22 +120,22 @@ section{position:relative}
 .nota{text-align:center;margin-top:34px;font-weight:700}
 
 /* ============ 3 · CÓMO ALQUILAR (línea de Edwin + formas libres + circo de fondo) ============ */
-.alquilar{position:relative;background:var(--bg-catalogo);overflow:hidden;padding-top:110px}
+.alquilar{position:relative;background:var(--bg-alquilar);overflow:hidden;padding-top:110px}
 .alquilar .sec-head{position:relative;z-index:3}
 /* Fondo del circo: celeste, suave y poco nítido (como la imagen de las montañas) */
 .fondo{position:absolute;inset:0;z-index:0;pointer-events:none;isolation:isolate}
 
 .fondo img{width:100%;height:100%;object-fit:cover;object-position:center top;
-  filter:grayscale(1) sepia(1) hue-rotate(160deg) saturate(1.6) blur(2.4px) contrast(.6) brightness(1.15);opacity:.6;mix-blend-mode:multiply}
+  filter:grayscale(1) sepia(1) hue-rotate(-8deg) saturate(2.2) blur(2.4px) contrast(.6) brightness(1.15);opacity:.45;mix-blend-mode:multiply}
 .fondo::after{content:"";position:absolute;inset:0;background:
-  radial-gradient(ellipse 60% 40% at 30% 30%,rgba(230,245,251,.55),transparent 70%),
-  radial-gradient(ellipse 50% 35% at 70% 65%,rgba(230,245,251,.45),transparent 70%),
-  linear-gradient(180deg,var(--celeste) 0%,rgba(230,245,251,0) 12%,rgba(230,245,251,0) 88%,var(--celeste) 100%)}
+  radial-gradient(ellipse 60% 40% at 30% 30%,rgba(255,204,26,.55),transparent 70%),
+  radial-gradient(ellipse 50% 35% at 70% 65%,rgba(255,204,26,.45),transparent 70%),
+  linear-gradient(180deg,var(--bg-alquilar) 0%,rgba(255,204,26,0) 12%,rgba(255,204,26,0) 88%,var(--bg-alquilar) 100%)}
 
 /* Lienzo con las mismas proporciones de tu dibujo (768 × 1280) */
 .lienzo{position:relative;z-index:2;height:max(1500px,135vw);max-height:2100px}
 .lienzo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
-.alquilar .linea{fill:none;stroke:#6f6a86;stroke-width:1.3;vector-effect:non-scaling-stroke}
+.alquilar .linea{fill:none;stroke:var(--tinta);stroke-width:1.3;vector-effect:non-scaling-stroke}
 .punto{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#9b1238;border:2px solid #2b1a2a;z-index:4}
 .bola{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--fucsia);border:4px solid #fff;box-shadow:0 0 0 10px rgba(255,79,163,.22);z-index:5}
 
@@ -151,7 +152,7 @@ section{position:relative}
 .paso-txt{position:absolute;z-index:4;max-width:330px}
 .paso-txt h3{font-family:"Nunito";font-weight:800;font-size:clamp(14px,1.4vw,20px);letter-spacing:.08em;text-transform:uppercase}
 .paso-txt h3 span{color:var(--fucsia);margin-right:6px}
-.paso-txt ul{list-style:none;margin-top:10px;display:grid;gap:5px;font-size:clamp(12px,1.05vw,15px);color:#4d5a72}
+.paso-txt ul{list-style:none;margin-top:10px;display:grid;gap:5px;font-size:clamp(12px,1.05vw,15px);color:var(--tinta)}
 .paso-txt li b{color:var(--tinta)}
 .paso-txt.t1{left:65%;top:16.5%}
 .paso-txt.t2{left:12%;top:47.5%;max-width:28%}
@@ -160,7 +161,7 @@ section{position:relative}
 /* ============ 4 · PREGUNTAS ============ */
 .faq{background:var(--bg-faq);overflow:hidden;padding:130px 0 150px}
 .faq .lista{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:14px;position:relative;z-index:2}
-.q{border-radius:40px;background:rgba(43,26,90,.07);border:2px solid transparent;transition:background .35s var(--ease),border-color .35s,box-shadow .35s}
+.q{border-radius:40px;background:rgba(255,255,255,.28);border:2px solid transparent;transition:background .35s var(--ease),border-color .35s,box-shadow .35s}
 .q.open{background:#fff;border-color:var(--tinta);box-shadow:var(--sombra)}
 .q button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 10px 10px 30px;font-weight:800;font-size:19px}
 .q button:focus-visible{outline:3px solid var(--fucsia);border-radius:40px}
@@ -252,7 +253,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:30px;
   <div class="fondos" id="fondos"></div>
 
   <div class="nav">
-    <a class="logo" href="#inicio"><small>DISFRACES</small><span>Kaike</span></a>
+    <a class="logo" href="#inicio"><small>DISFRACES</small><span>KAYKE</span></a>
     <nav class="menu" aria-label="Secciones">
       <a href="#inicio" class="on">Inicio</a><a href="#disfraces">Disfraces</a><a href="#alquilar">Cómo alquilar</a><a href="#preguntas">Preguntas</a><a href="#ubicacion">Ubicación</a>
     </nav>
@@ -360,7 +361,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:30px;
   <div class="pie-ancho">
     <div class="pie">
       <div class="marca">
-        <a class="logo" href="#inicio"><small>DISFRACES</small><span>Kaike</span></a>
+        <a class="logo" href="#inicio"><small>DISFRACES</small><span>KAYKE</span></a>
         <p>Alquiler de disfraces para niños y grandes, de la talla 4 hasta adulto. Cumpleaños, actuaciones, Halloween y Navidad.</p>
         <a class="btn" href="https://wa.me/51963500423?text=Hola%2C%20quiero%20alquilar%20un%20disfraz" target="_blank" rel="noopener">Escríbenos por WhatsApp →</a>
       </div>
@@ -372,7 +373,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:30px;
 
     <div class="mapa-fila">
       <div class="mapa">
-        <iframe title="Mapa de Disfraces Kaike" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        <iframe title="Mapa de Disfraces KAYKE" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
           src="https://www.google.com/maps?q=-12.015025,-77.027170&z=18&output=embed"></iframe>
       </div>
       <div class="mapa-txt">
@@ -382,7 +383,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:30px;
       </div>
     </div>
 
-    <div class="legal"><span>© 2026 Disfraces Kaike · Alquiler de disfraces</span><span>San Juan de Amancaes, Rímac</span></div>
+    <div class="legal"><span>© 2026 Disfraces KAYKE · Alquiler de disfraces</span><span>San Juan de Amancaes, Rímac</span></div>
   </div>
 </footer>
 
@@ -397,9 +398,9 @@ const IMG = f => "assets/pinterest/" + f + ".jpg";
 
 /* ---------- 1 · INICIO: cambio de disfraz (fondo del color del disfraz, con grises) ---------- */
 const slides = [
-  { png:"pirata",  nombre:"Pirata",  precio:22, dot:"#4a4a52", fondo:"radial-gradient(ellipse 60% 65% at 50% 52%, #7a7a84 0%, #4a4a52 45%, #26262c 100%)" },
-  { png:"mapache", nombre:"Mapache", precio:20, dot:"#d0681e", fondo:"radial-gradient(ellipse 60% 65% at 50% 52%, #e08a3c 0%, #b85a1c 45%, #4e2e1e 100%)" },
-  { png:"duende",  nombre:"Duende",  precio:16, dot:"#c42a32", fondo:"radial-gradient(ellipse 60% 65% at 50% 52%, #e2545a 0%, #a8222a 45%, #4a1418 100%)" }
+  { png:"pirata",  nombre:"Pirata",  precio:22, dot:"#1652E0", fondo:"radial-gradient(ellipse 60% 65% at 50% 52%, #4FA8FF 0%, #1652E0 45%, #0A1F6B 100%)" },
+  { png:"mapache", nombre:"Mapache", precio:20, dot:"#FF6A00", fondo:"radial-gradient(ellipse 60% 65% at 50% 52%, #FFB23F 0%, #FF6A00 45%, #8A2C00 100%)" },
+  { png:"duende",  nombre:"Duende",  precio:16, dot:"#E0102B", fondo:"radial-gradient(ellipse 60% 65% at 50% 52%, #FF5A6E 0%, #E0102B 45%, #6B0013 100%)" }
 ];
 const PNG = n => "assets/png/" + n + ".png";
 const stage = document.getElementById("stage"), dots = document.getElementById("dots"), fondos = document.getElementById("fondos");

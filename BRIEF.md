@@ -1,7 +1,7 @@
-# BRIEF · Disfraces Kaike — Propuesta 1 (niños)
+# BRIEF · Disfraces KAYKE — Propuesta 1 (niños)
 
 ## Negocio
-- Disfraces Kaike: alquiler de disfraces, talla 4 a adulto. 1 año en el rubro.
+- Disfraces KAYKE: alquiler de disfraces, talla 4 a adulto. 1 año en el rubro.
 - Público: niños (y sus papás) y adultos. Clientes independientes, casi nunca colegios.
 - Objetivo: que más gente pida su disfraz por WhatsApp → más alquileres.
 
@@ -18,13 +18,13 @@
 ## Branding ELEGIDO: 01 · Piñata (de branding.html)
 - Fondo crema   #FFF4D6
 - Tinta morada  #2B1A5A  (textos, bordes, sombras de botón)
-- Fucsia        #FF4FA3  (acento principal, palabra «Kaike», botones)
+- Fucsia        #FF4FA3  (acento principal, palabra «KAYKE», botones)
 - Celeste       #00B8D9  (acento 2)
 - Amarillo      #FFC300  (acento 3)
 - WhatsApp      #25D366  (solo el botón circular)
 - Letras: títulos Lilita One · textos Nunito (400/700/800)
 - Detalles: confeti de puntitos de colores; botones de píldora con sombra dura morada (4px 4px 0 #2B1A5A).
-- Wordmark: «DISFRACES» pequeño en mayúsculas + «Kaike» grande en fucsia.
+- Wordmark: «DISFRACES» pequeño en mayúsculas + «KAYKE» grande en fucsia.
 - Logo real del local: pendiente (cuando llegue, se adapta).
 
 ## Medios
